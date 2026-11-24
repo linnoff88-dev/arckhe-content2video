@@ -1,12 +1,12 @@
-# Content2Video INEMA
+# Content2Video ARCKHÉ
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
 One link goes in; an editable video comes out. The project reads a page, creates a script, storyboard, narration, captions, and motion design in HyperFrames, makes everything available for review, and only then renders the MP4.
 
-The current default is a vertical video in Brazilian Portuguese, about 1 minute long with 30% tolerance (42–78 s), using the fixed voice `pt-BR-FranciscaNeural` and a minimum score of 8. The source page’s language does not change the voice: an English source still gets pt-BR narration unless explicitly requested otherwise.
+The current default is a vertical video in Brazilian Portuguese, about 1 minute long with 30% tolerance (42â€“78 s), using the fixed voice `pt-BR-FranciscaNeural` and a minimum score of 8. The source pageâ€™s language does not change the voice: an English source still gets pt-BR narration unless explicitly requested otherwise.
 
-[Open the visual guide](https://inematds.github.io/content2video/guia/en/) · [Project plan](docs/plano_content2video_inema.md)
+[Open the visual guide](https://linnoff88-dev.github.io/ Â· [Project plan](docs/plano_content2video_ARCKHÉ.md)
 
 Current version: `v1.06.00`. The history and planned updates are in the [ROADMAP](ROADMAP.md).
 
@@ -60,13 +60,13 @@ codex login status
 ## Installation
 
 ```bash
-git clone https://github.com/inematds/content2video.git
+git clone https://github.com/linnoff88-dev/content2video.git
 cd content2video
 cp .env.example .env
 npm install
 ```
 
-The actual `.env` file is never committed. The documented defaults are in `.env.example`. By default, `APP_HOST=0.0.0.0` and `PREVIEW_HOST=0.0.0.0` make the interface and editor available on all of the machine’s network interfaces.
+The actual `.env` file is never committed. The documented defaults are in `.env.example`. By default, `APP_HOST=0.0.0.0` and `PREVIEW_HOST=0.0.0.0` make the interface and editor available on all of the machineâ€™s network interfaces.
 
 ## Use with the interface
 
@@ -91,7 +91,7 @@ http://192.168.2.99:3080
 http://192.168.1.172:3080
 ```
 
-List the available addresses with `hostname -I`. The address `0.0.0.0` is only the server’s listening address and should not be entered in the browser.
+List the available addresses with `hostname -I`. The address `0.0.0.0` is only the serverâ€™s listening address and should not be entered in the browser.
 
 ### Operation and diagnostics
 
@@ -128,12 +128,12 @@ npm start
 In the interface:
 
 1. Paste the page or article link.
-2. To guide the angle, fill in **Video objective**. This instruction supplements the link and defines the audience, focus, and message without replacing the source’s facts.
-3. Choose **9:16 Vertical** (`1080 × 1920`) or **16:9 Horizontal** (`1920 × 1080`).
+2. To guide the angle, fill in **Video objective**. This instruction supplements the link and defines the audience, focus, and message without replacing the sourceâ€™s facts.
+3. Choose **9:16 Vertical** (`1080 Ã— 1920`) or **16:9 Horizontal** (`1920 Ã— 1080`).
 4. In the **Speaking style** dropdown, choose **Popular and simple**, **Natural conversation**, or **Technical and detailed**. The popular style uses short sentences and common words, and explains difficult terms with examples.
 5. In the **Speech pace** dropdown, choose **Calm** (`-10%`), **Natural** (`+0%`), or **Fast** (`+12%`).
-6. Leave **Add INEMA.CLUB CTA at the end** checked, or uncheck it to produce the video without the closing.
-7. Choose the **Visual preset**. The default **Automatic — planner decides** analyzes the source, audience, and format to create a specific direction; the other presets apply defined visual guidelines. Use **Edit preset on another screen** to adjust the palette, typography, composition, movement, and media.
+6. Leave **Add ARCKHÉ AI CTA at the end** checked, or uncheck it to produce the video without the closing.
+7. Choose the **Visual preset**. The default **Automatic â€” planner decides** analyzes the source, audience, and format to create a specific direction; the other presets apply defined visual guidelines. Use **Edit preset on another screen** to adjust the palette, typography, composition, movement, and media.
 8. Click **Create visual direction**. The system researches the source and prepares only the brief, storyboard, and one pilot scene.
 9. In the visual gate, review the image. Choose **Approve visual and produce**, **Edit preset**, or **Update pilot scene**. The voice and full set of scenes are generated only after approval.
 10. During production, the status shows the current activity and keeps the editor, prompt editing, copy, and render actions locked to prevent opening or changing an incomplete composition.
@@ -142,19 +142,19 @@ In the interface:
 13. Click **Approve and render**, then download the MP4 from the project card.
 14. When the status changes to **Ready to watch**, the play button appears on the cover and opens the final MP4.
 
-Both choices are recorded in `BRIEF.md` and `meta.json` as `conversation_style`, `speech_pace`, and `voice_rate` before audio generation. Edits and regenerations preserve the project’s style and pace.
+Both choices are recorded in `BRIEF.md` and `meta.json` as `conversation_style`, `speech_pace`, and `voice_rate` before audio generation. Edits and regenerations preserve the projectâ€™s style and pace.
 
 ### Phases, resuming, and canceling
 
-Each job shows its type, format, total time, current phase, and time spent on each step. The active step’s duration keeps counting; completed steps retain their final time. Generation, copying, prompt editing, and rendering have their own timelines. While a job is queued or running, the **Cancel** button stops the Codex, HyperFrames, browser, and FFmpeg processes associated with it.
+Each job shows its type, format, total time, current phase, and time spent on each step. The active stepâ€™s duration keeps counting; completed steps retain their final time. Generation, copying, prompt editing, and rendering have their own timelines. While a job is queued or running, the **Cancel** button stops the Codex, HyperFrames, browser, and FFmpeg processes associated with it.
 
-The interface uses the generator’s latest activity to avoid announcing validation while scenes are still being built. A job is complete only when `index.html` contains a finished composition; an empty initial file does not unlock the editor.
+The interface uses the generatorâ€™s latest activity to avoid announcing validation while scenes are still being built. A job is complete only when `index.html` contains a finished composition; an empty initial file does not unlock the editor.
 
 Canceling preserves the files produced up to that point for inspection or resuming. The job history stays in memory during the current server session; restarting the application clears the job list, but projects and files remain in `output/content2video/`.
 
 When a render fails or is canceled, valid files remain as checkpoints in `.runtime/render-staging/`. During the same server session, **Continue where you left off** reuses these files and skips validation, rendering, or CTA steps that have already been completed. Skipped phases appear as **reused** and do not get a new duration.
 
-This is the default behavior: continuing reuses what is already ready. Use **Redo full render** only when you want to discard that attempt’s checkpoint and run all phases again. After the MP4 is successfully saved to `output/content2video/<projeto>/renders/`, temporary checkpoints are removed.
+This is the default behavior: continuing reuses what is already ready. Use **Redo full render** only when you want to discard that attemptâ€™s checkpoint and run all phases again. After the MP4 is successfully saved to `output/content2video/<projeto>/renders/`, temporary checkpoints are removed.
 
 ### Edit visually or with a prompt
 
@@ -228,7 +228,7 @@ Remove continuous floating, decorative parallax, and simultaneous animations.
 **Strengthen the opening hook**
 
 ```text
-Rewrite only the first 5 seconds to open with the article’s most concrete consequence.
+Rewrite only the first 5 seconds to open with the articleâ€™s most concrete consequence.
 Make the image prove the statement. Preserve the facts, voice, style, and rest of the video.
 Do not use a generic question or sensational promise.
 ```
@@ -249,25 +249,25 @@ or scale the horizontal layout. Preserve the script, voice, identity, and readin
 Reposition images and data to take advantage of vertical reading.
 ```
 
-**Reuse another project’s style**
+**Reuse another projectâ€™s style**
 
 ```text
 Use the project <nome-do-projeto> as a visual reference: palette, typography, density,
 image treatment, and movement pace. Do not copy content or scene structure.
-Preserve this video’s script and voice, and record the reference in the brief.
+Preserve this videoâ€™s script and voice, and record the reference in the brief.
 ```
 
 ### Automatic CTA
 
-**Add INEMA.CLUB CTA at the end** is checked by default when creating a video, editing with a prompt, and creating copies. The choice is saved as `include_cta` in the project’s `meta.json` and appears on the card as **CTA at the end** or **No CTA**.
+**Add ARCKHÉ AI CTA at the end** is checked by default when creating a video, editing with a prompt, and creating copies. The choice is saved as `include_cta` in the projectâ€™s `meta.json` and appears on the card as **CTA at the end** or **No CTA**.
 
 When you click **Approve and render**, the system renders the editable composition and, when the option is active, appends a 5.5-second closing suited to the selected format. The CTA is not inserted into the editable scenes; it is joined only to the final MP4. This means it can be turned on or off in a future edit without changing the video content.
 
 The files reused by the render are located at:
 
 ```text
-output/content2video/inema-club-cta/renders/inema-club-cta.mp4
-output/content2video/inema-club-cta/renders/inema-club-cta-16x9.mp4
+output/content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta.mp4
+output/content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta-16x9.mp4
 ```
 
 During rendering, the interface separately shows **Rendering video** and **Adding CTA**. If the CTA is unchecked, this step is skipped.
@@ -287,16 +287,16 @@ npm run video -- --help
 Create a project from a URL. The final, optional argument sets the folder name:
 
 ```bash
-npm run video:create -- https://www.inema.club/ inema-club-promo
+npm run video:create -- https://www.ARCKHÉ AI/ ARCKHÉ-club-promo
 ```
 
-The command creates `output/content2video/inema-club-promo/`, generates the editable material, and validates the composition, but does not render automatically. Then:
+The command creates `output/content2video/ARCKHÉ-club-promo/`, generates the editable material, and validates the composition, but does not render automatically. Then:
 
 ```bash
 npm run video:list
-npm run video:check -- inema-club-promo
-npm run video:preview -- inema-club-promo
-npm run video:render -- inema-club-promo
+npm run video:check -- ARCKHÉ-club-promo
+npm run video:preview -- ARCKHÉ-club-promo
+npm run video:render -- ARCKHÉ-club-promo
 ```
 
 The final MP4 is located at:
@@ -308,10 +308,10 @@ output/content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
 You can also run HyperFrames directly inside any video project:
 
 ```bash
-cd output/content2video/inema-club-promo
+cd output/content2video/ARCKHÉ-club-promo
 npx --yes hyperframes@0.8.20 check
 npx --yes hyperframes@0.8.20 preview
-npx --yes hyperframes@0.8.20 render --quality high --output renders/inema-club-promo.mp4
+npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHÉ-club-promo.mp4
 ```
 
 ## Subscription OAuth or API
@@ -351,13 +351,13 @@ These two options control the agent that builds the project. Neither activates v
 | Voice | `pt-BR-FranciscaNeural` via Edge TTS |
 | Duration | 60 s, accepted range of 42 to 78 s |
 | Minimum quality | 8 |
-| Format | 9:16, 1080 × 1920, 30 fps |
-| Alternate format | 16:9, 1920 × 1080, 30 fps |
+| Format | 9:16, 1080 Ã— 1920, 30 fps |
+| Alternate format | 16:9, 1920 Ã— 1080, 30 fps |
 | Render | High-quality MP4, after approval |
 
 ## Example projects
 
-- `output/content2video/inema-club-promo`: INEMA.club video;
+- `output/content2video/ARCKHÉ-club-promo`: ARCKHÉ AI video;
 - `output/content2video/zuckerberg-anti-dolly-parton`: English article narrated with the same Brazilian voice;
 - `output/content2video/mudancas-compostas`: original MVP of approximately 1 minute.
 
@@ -401,4 +401,4 @@ The FEATURE and FIX fields are displayed with two digits, but remain numerically
 
 ## License
 
-Internal and educational use by INEMA. Check the rights to the source content and media before distributing each video.
+Internal and educational use by ARCKHÉ. Check the rights to the source content and media before distributing each video.

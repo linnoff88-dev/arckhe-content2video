@@ -103,7 +103,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
   letter-spacing: .04em;
 }
 
-.inema-link {
+.ARCKHÉ-link {
   color: var(--cyan-soft);
   font-size: 13px;
   font-weight: 650;
@@ -111,7 +111,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
   text-decoration: none;
 }
 
-.inema-link:hover { color: var(--cyan); }
+.ARCKHÉ-link:hover { color: var(--cyan); }
 
 .topbar-link, .page-context {
   color: var(--muted);
@@ -875,10 +875,10 @@ main { padding: clamp(30px, 5vw, 72px) clamp(20px, 4vw, 64px) 72px; }
 
 @media (max-width: 680px) {
   .topbar { min-height: 66px; }
-  .topbar .app-version, .topbar .brand-separator, .topbar .inema-link { display: none; }
+  .topbar .app-version, .topbar .brand-separator, .topbar .ARCKHÉ-link { display: none; }
   .brand-group { gap: 9px; }
   .brand { gap: 9px; font-size: 13px; }
-  .inema-link { font-size: 11px; }
+  .ARCKHÉ-link { font-size: 11px; }
   .system-state .auth-detail { display: none; }
   .system-state .auth-short { display: inline; }
   main { padding-top: 34px; }

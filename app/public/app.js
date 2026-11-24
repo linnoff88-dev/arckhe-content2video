@@ -60,7 +60,7 @@ async function initialize() {
     setInterval(refresh, 3500);
   } catch (error) {
     toast(error.message, true);
-    elements.authLabel.textContent = "Sistema indisponível";
+    elements.authLabel.textContent = "Sistema indisponÃ­vel";
     elements.systemState.classList.remove("is-checking", "is-ready");
     elements.systemState.classList.add("is-error");
   }
@@ -82,23 +82,23 @@ function renderConfig() {
   const pace = config.speechPaces?.find((item) => item.value === config.speechPace);
   if (config.conversationStyles?.some((item) => item.value === config.conversationStyle)) elements.conversationSelect.value = config.conversationStyle;
   if (config.speechPaces?.some((item) => item.value === config.speechPace)) elements.speechPaceSelect.value = config.speechPace;
-  elements.visualPresetSelect.innerHTML = (config.visualPresets || []).map((preset) => `<option value="${escapeHtml(preset.id)}">${escapeHtml(preset.name)} — ${escapeHtml(preset.description)}</option>`).join("");
+  elements.visualPresetSelect.innerHTML = (config.visualPresets || []).map((preset) => `<option value="${escapeHtml(preset.id)}">${escapeHtml(preset.name)} â€” ${escapeHtml(preset.description)}</option>`).join("");
   elements.visualPresetSelect.value = config.defaultVisualPresetId;
   updatePresetEditLink();
   elements.appVersion.textContent = config.version;
   elements.authLabel.textContent = config.authReady
-    ? `${config.authMessage} · ${config.voiceId}`
+    ? `${config.authMessage} Â· ${config.voiceId}`
     : config.authMessage;
-  elements.authShort.textContent = config.authReady ? "Pronto" : "Atenção";
+  elements.authShort.textContent = config.authReady ? "Pronto" : "AtenÃ§Ã£o";
   elements.systemState.classList.remove("is-checking", "is-ready", "is-error");
   elements.systemState.classList.add(config.authReady ? "is-ready" : "is-error");
   const facts = [
-    `${config.targetDuration}s ±${config.tolerance}%`,
-    `${config.aspectRatio} · ${config.resolution}`,
-    `${config.language} · ${config.voiceId}`,
-    `${conversation?.label || config.conversationStyle} · fala ${pace?.label?.toLowerCase() || config.speechPace}`,
-    `qualidade ≥ ${config.minimumQuality}`,
-    "gate visual antes da produção"
+    `${config.targetDuration}s Â±${config.tolerance}%`,
+    `${config.aspectRatio} Â· ${config.resolution}`,
+    `${config.language} Â· ${config.voiceId}`,
+    `${conversation?.label || config.conversationStyle} Â· fala ${pace?.label?.toLowerCase() || config.speechPace}`,
+    `qualidade â‰¥ ${config.minimumQuality}`,
+    "gate visual antes da produÃ§Ã£o"
   ];
   elements.defaults.innerHTML = facts.map((fact) => `<span>${escapeHtml(fact)}</span>`).join("");
 }
@@ -126,12 +126,12 @@ function renderJobs() {
   }
   elements.jobs.innerHTML = state.jobs.map((job) => {
     const presentation = jobPresentation(job);
-    const statusLabel = { queued: "Na fila", running: "Em andamento", awaiting_approval: "Sua aprovação", cancelling: "Cancelando", cancelled: "Cancelado", completed: "Concluído", failed: "Falhou" }[job.status] || job.status;
-    const typeLabel = { generation: "Novo vídeo", duplicate: "Cópia", edit: "Edição por prompt", render: "Render" }[job.type] || job.type;
+    const statusLabel = { queued: "Na fila", running: "Em andamento", awaiting_approval: "Sua aprovaÃ§Ã£o", cancelling: "Cancelando", cancelled: "Cancelado", completed: "ConcluÃ­do", failed: "Falhou" }[job.status] || job.status;
+    const typeLabel = { generation: "Novo vÃ­deo", duplicate: "CÃ³pia", edit: "EdiÃ§Ã£o por prompt", render: "Render" }[job.type] || job.type;
     const message = job.retryable
       ? job.resumeAvailable
-        ? "Há etapas concluídas salvas. Continue do checkpoint ou escolha refazer todo o render."
-        : "Não há um checkpoint reutilizável desta tentativa. Uma nova tentativa começará do início."
+        ? "HÃ¡ etapas concluÃ­das salvas. Continue do checkpoint ou escolha refazer todo o render."
+        : "NÃ£o hÃ¡ um checkpoint reutilizÃ¡vel desta tentativa. Uma nova tentativa comeÃ§arÃ¡ do inÃ­cio."
       : job.error || presentation.stage;
     const phases = job.phases.map((phase, index) => {
       const timing = job.phaseTimings?.find((item) => item.phaseIndex === index);
@@ -148,19 +148,19 @@ function renderJobs() {
     const projectBusy = state.jobs.some((candidate) => candidate.id !== job.id && candidate.project === job.project && ["queued", "running", "cancelling", "awaiting_approval"].includes(candidate.status));
     const recovery = job.retryable && !projectBusy
       ? job.resumeAvailable
-        ? `<div class="job-recovery" aria-label="Opções para tentar novamente">
+        ? `<div class="job-recovery" aria-label="OpÃ§Ãµes para tentar novamente">
             <button class="retry-action is-primary" type="button" data-job-action="resume" data-job="${escapeHtml(job.id)}">${icons.render}<span>Continuar de onde parou</span></button>
             <button class="retry-action" type="button" data-job-action="restart" data-job="${escapeHtml(job.id)}">${icons.retry}<span>Refazer render completo</span></button>
           </div>`
         : `<div class="job-recovery"><button class="retry-action is-primary" type="button" data-job-action="restart" data-job="${escapeHtml(job.id)}">${icons.retry}<span>Tentar novamente</span></button></div>`
       : "";
     const visualGate = job.status === "awaiting_approval" && job.visualGate?.previewUrl
-      ? `<section class="visual-gate${job.aspectRatio === "16:9" ? " is-horizontal" : ""}" aria-label="Aprovação da direção visual">
+      ? `<section class="visual-gate${job.aspectRatio === "16:9" ? " is-horizontal" : ""}" aria-label="AprovaÃ§Ã£o da direÃ§Ã£o visual">
           <a class="visual-gate-preview" href="${escapeHtml(job.visualGate.previewUrl)}" target="_blank" rel="noopener" aria-label="Abrir cena-piloto em tamanho completo"><img src="${escapeHtml(job.visualGate.previewUrl)}" alt="Cena-piloto de ${escapeHtml(humanize(job.project))}"></a>
           <div class="visual-gate-copy">
             <span>Preset em uso</span>
             <strong>${escapeHtml(job.visualPresetName || "Preset visual")}</strong>
-            <p>Confira composição, tipografia, cores e tratamento das imagens. A produção completa só começa após sua aprovação.</p>
+            <p>Confira composiÃ§Ã£o, tipografia, cores e tratamento das imagens. A produÃ§Ã£o completa sÃ³ comeÃ§a apÃ³s sua aprovaÃ§Ã£o.</p>
             <div class="visual-gate-actions">
               <button class="retry-action is-primary" type="button" data-job-action="approve-visual" data-job="${escapeHtml(job.id)}">${icons.render}<span>Aprovar visual e produzir</span></button>
               <a class="retry-action" href="/presets.html?preset=${encodeURIComponent(job.visualPresetId || "")}" target="_blank" rel="noopener">${icons.edit}<span>Editar preset</span></a>
@@ -178,7 +178,7 @@ function renderJobs() {
       ${job.retryable && job.error ? `<p class="job-error-detail">Detalhe: ${escapeHtml(job.error)}</p>` : ""}
       <ol class="job-phases" aria-label="Fases de ${escapeHtml(typeLabel)}">${phases}</ol>
       <div class="job-progress" aria-label="${escapeHtml(statusLabel)}"><i></i></div>
-      <div class="job-actions"><span class="job-format">${escapeHtml(typeLabel)} · ${escapeHtml(job.aspectRatio)} · ${escapeHtml(job.conversationStyleLabel)} · fala ${escapeHtml(job.speechPaceLabel?.toLowerCase())} · ${formatDuration(job.totalDurationMs ?? elapsedDuration(job))} no total</span>${cancel}</div>
+      <div class="job-actions"><span class="job-format">${escapeHtml(typeLabel)} Â· ${escapeHtml(job.aspectRatio)} Â· ${escapeHtml(job.conversationStyleLabel)} Â· fala ${escapeHtml(job.speechPaceLabel?.toLowerCase())} Â· ${formatDuration(job.totalDurationMs ?? elapsedDuration(job))} no total</span>${cancel}</div>
       ${visualGate}
       ${recovery}
     </article>`;
@@ -186,7 +186,7 @@ function renderJobs() {
 }
 
 function renderProjects() {
-  elements.projectCount.textContent = `${state.projects.length} ${state.projects.length === 1 ? "projeto disponível" : "projetos disponíveis"}`;
+  elements.projectCount.textContent = `${state.projects.length} ${state.projects.length === 1 ? "projeto disponÃ­vel" : "projetos disponÃ­veis"}`;
   if (!state.projects.length) {
     elements.projects.replaceChildren(document.querySelector("#empty-projects-template").content.cloneNode(true));
     return;
@@ -194,40 +194,40 @@ function renderProjects() {
   elements.projects.innerHTML = state.projects.map((project) => {
     const latest = project.renders[0];
     const posterMedia = project.thumbnail
-      ? `<img src="${project.thumbnail}" alt="Prévia de ${escapeHtml(project.name)}" loading="lazy">`
+      ? `<img src="${project.thumbnail}" alt="PrÃ©via de ${escapeHtml(project.name)}" loading="lazy">`
       : `<div class="poster-placeholder" aria-hidden="true">${icons.project}</div>`;
     const activeJob = state.jobs.find((job) => job.project === project.slug && ["queued", "running", "cancelling", "awaiting_approval"].includes(job.status));
     const activePresentation = activeJob ? jobPresentation(activeJob) : null;
     const effectiveCta = activeJob ? activeJob.includeCta ?? project.includeCta : project.includeCta;
-    const projectStatus = activeJob ? `${activePresentation.stage} · editor após concluir` : latest ? "Pronto para assistir" : "Aguardando revisão";
+    const projectStatus = activeJob ? `${activePresentation.stage} Â· editor apÃ³s concluir` : latest ? "Pronto para assistir" : "Aguardando revisÃ£o";
     const statusClass = activeJob ? "is-active" : latest ? "is-ready" : "is-pending";
     const renderMeta = latest ? formatBytes(latest.size) : "Ainda sem MP4";
     const download = latest ? `<a class="download-action" href="${latest.url}" download>${icons.download}<span>Baixar</span></a>` : "";
     const poster = latest
-      ? `<a class="project-poster" href="${latest.url}" target="_blank" rel="noopener noreferrer" aria-label="Assistir ao vídeo pronto ${escapeHtml(project.name)}">${posterMedia}<span class="poster-play" aria-hidden="true">${icons.render}</span></a>`
-      : `<div class="project-poster" role="img" aria-label="${escapeHtml(project.name)} — aguardando revisão">${posterMedia}</div>`;
+      ? `<a class="project-poster" href="${latest.url}" target="_blank" rel="noopener noreferrer" aria-label="Assistir ao vÃ­deo pronto ${escapeHtml(project.name)}">${posterMedia}<span class="poster-play" aria-hidden="true">${icons.render}</span></a>`
+      : `<div class="project-poster" role="img" aria-label="${escapeHtml(project.name)} â€” aguardando revisÃ£o">${posterMedia}</div>`;
     const commandOpen = !activeJob && state.command?.project === project.slug;
     const commandMode = commandOpen ? state.command.mode : "edit";
     const isDuplicate = commandMode === "duplicate";
-    const commandTitle = isDuplicate ? "Criar uma cópia com instruções" : "Editar este projeto com uma instrução";
+    const commandTitle = isDuplicate ? "Criar uma cÃ³pia com instruÃ§Ãµes" : "Editar este projeto com uma instruÃ§Ã£o";
     const commandDescription = isDuplicate
-      ? "O original fica intacto. A nova versão recebe somente as mudanças que você descrever."
-      : "A alteração acontece neste projeto. Diga também o que deve permanecer como está.";
+      ? "O original fica intacto. A nova versÃ£o recebe somente as mudanÃ§as que vocÃª descrever."
+      : "A alteraÃ§Ã£o acontece neste projeto. Diga tambÃ©m o que deve permanecer como estÃ¡.";
     const commandPanel = `<form class="project-command" data-command-form data-project="${escapeHtml(project.slug)}" data-mode="${escapeHtml(commandMode)}" ${commandOpen ? "" : "hidden"}>
       <div class="project-command-copy"><h4>${commandTitle}</h4><p>${commandDescription}</p></div>
-      ${isDuplicate ? "" : `<div class="prompt-presets" aria-label="Instruções rápidas"><span>Atalhos</span><button type="button" data-prompt-preset="continue">Continuar de onde parou</button><button type="button" data-prompt-preset="validate">Corrigir e validar</button></div>`}
-      <textarea name="instructions" maxlength="6000" required placeholder="Ex.: retire a cena sobre preços, mantenha a voz e deixe o ritmo mais direto.">${commandOpen ? escapeHtml(state.command.instructions) : ""}</textarea>
+      ${isDuplicate ? "" : `<div class="prompt-presets" aria-label="InstruÃ§Ãµes rÃ¡pidas"><span>Atalhos</span><button type="button" data-prompt-preset="continue">Continuar de onde parou</button><button type="button" data-prompt-preset="validate">Corrigir e validar</button></div>`}
+      <textarea name="instructions" maxlength="6000" required placeholder="Ex.: retire a cena sobre preÃ§os, mantenha a voz e deixe o ritmo mais direto.">${commandOpen ? escapeHtml(state.command.instructions) : ""}</textarea>
       ${formatPicker(project.slug, commandOpen ? state.command.aspectRatio : project.aspectRatio)}
       ${ctaPicker(commandOpen ? state.command.includeCta : project.includeCta)}
       <div class="command-actions">
         <button class="command-close" type="button" data-command-close>Fechar</button>
-        <button class="command-submit" type="submit">${isDuplicate ? "Criar cópia" : "Aplicar edição"}</button>
+        <button class="command-submit" type="submit">${isDuplicate ? "Criar cÃ³pia" : "Aplicar ediÃ§Ã£o"}</button>
       </div>
     </form>`;
     const unavailable = activeJob
-      ? `disabled aria-disabled="true" title="Disponível quando a produção terminar"`
+      ? `disabled aria-disabled="true" title="DisponÃ­vel quando a produÃ§Ã£o terminar"`
       : "";
-    const editorLabel = activeJob ? "Editor após concluir" : "Abrir editor";
+    const editorLabel = activeJob ? "Editor apÃ³s concluir" : "Abrir editor";
     return `<article class="project${project.aspectRatio === "16:9" ? " is-horizontal" : ""}" data-project="${escapeHtml(project.slug)}">
       ${poster}
       <div class="project-body">
@@ -246,7 +246,7 @@ function renderProjects() {
       <div class="project-actions">
         <button class="secondary-action" type="button" data-action="edit-visual" data-project="${escapeHtml(project.slug)}" ${unavailable}>${icons.edit}<span class="action-label">${editorLabel}</span></button>
         <button class="secondary-action is-accent" type="button" data-action="edit-prompt" data-project="${escapeHtml(project.slug)}" ${unavailable}>${icons.prompt}<span class="action-label">Editar com prompt</span></button>
-        <button class="secondary-action" type="button" data-action="duplicate" data-project="${escapeHtml(project.slug)}" ${unavailable}>${icons.duplicate}<span class="action-label">Criar cópia</span></button>
+        <button class="secondary-action" type="button" data-action="duplicate" data-project="${escapeHtml(project.slug)}" ${unavailable}>${icons.duplicate}<span class="action-label">Criar cÃ³pia</span></button>
         <button class="secondary-action" type="button" data-action="render" data-project="${escapeHtml(project.slug)}" ${unavailable}>${icons.render}<span class="action-label">Aprovar e renderizar</span></button>
         ${download}
       </div>
@@ -265,26 +265,26 @@ function jobPresentation(job) {
     .filter((line) => line && !/\bERROR\b|verification failed|operation not permitted/i.test(line));
 
   for (const activity of activities) {
-    if (/\bhyperframes(?:@\S+)?\s+check\b|validando|valida[cç][aã]o|inspe[cç][aã]o|auditoria|margem|passe final/i.test(activity)) {
-      return { stage: "Validando composição", phaseIndex: 4 };
+    if (/\bhyperframes(?:@\S+)?\s+check\b|validando|valida[cÃ§][aÃ£]o|inspe[cÃ§][aÃ£]o|auditoria|margem|passe final/i.test(activity)) {
+      return { stage: "Validando composiÃ§Ã£o", phaseIndex: 4 };
     }
-    if (/\bhyperframes(?:@\S+)?\s+snapshot\b|snapshots?|imagens? de revis[aã]o/i.test(activity)) {
-      return { stage: "Gerando imagens de revisão", phaseIndex: 4 };
+    if (/\bhyperframes(?:@\S+)?\s+snapshot\b|snapshots?|imagens? de revis[aÃ£]o/i.test(activity)) {
+      return { stage: "Gerando imagens de revisÃ£o", phaseIndex: 4 };
     }
-    if (/edge-tts|ffmpeg|\b[aá]udio\b|\bvoz\b|narra[cç][aã]o/i.test(activity)) {
-      return { stage: "Produzindo mídia e voz", phaseIndex: 3 };
+    if (/edge-tts|ffmpeg|\b[aÃ¡]udio\b|\bvoz\b|narra[cÃ§][aÃ£]o/i.test(activity)) {
+      return { stage: "Produzindo mÃ­dia e voz", phaseIndex: 3 };
     }
-    if (/storyboard|roteiro|frames?|cenas?|composi[cç][aã]o|timelines?|primeira metade|segunda onda|constru[cç][aã]o/i.test(activity)) {
+    if (/storyboard|roteiro|frames?|cenas?|composi[cÃ§][aÃ£]o|timelines?|primeira metade|segunda onda|constru[cÃ§][aÃ£]o/i.test(activity)) {
       return { stage: "Criando cenas", phaseIndex: 2 };
     }
   }
-  if (job.phaseIndex >= 4) return { stage: "Produção em andamento", phaseIndex: 2 };
+  if (job.phaseIndex >= 4) return { stage: "ProduÃ§Ã£o em andamento", phaseIndex: 2 };
   return presentation;
 }
 
 function formatPicker(project, selected) {
   const name = `command-aspect-${project}`;
-  return `<fieldset class="format-picker" aria-label="Formato desta versão">
+  return `<fieldset class="format-picker" aria-label="Formato desta versÃ£o">
     <legend>Formato</legend>
     <label><input type="radio" name="${escapeHtml(name)}" value="9:16" ${selected === "9:16" ? "checked" : ""}><span><i class="format-icon vertical" aria-hidden="true"></i>9:16 <small>Vertical</small></span></label>
     <label><input type="radio" name="${escapeHtml(name)}" value="16:9" ${selected === "16:9" ? "checked" : ""}><span><i class="format-icon horizontal" aria-hidden="true"></i>16:9 <small>Horizontal</small></span></label>
@@ -295,7 +295,7 @@ function ctaPicker(checked) {
   return `<label class="cta-choice compact">
     <input type="checkbox" name="includeCta" ${checked ? "checked" : ""}>
     <span class="cta-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.8 2.8 6.2-6.2"/></svg></span>
-    <span><strong>Adicionar CTA INEMA.CLUB ao final</strong><small>Ative para incluir o encerramento; desative para renderizar sem ele.</small></span>
+    <span><strong>Adicionar CTA ARCKHÉ AI ao final</strong><small>Ative para incluir o encerramento; desative para renderizar sem ele.</small></span>
   </label>`;
 }
 
@@ -315,7 +315,7 @@ elements.form.addEventListener("submit", async (event) => {
     await api("/api/jobs", { method: "POST", body: JSON.stringify({ url, objective, aspectRatio, conversationStyle, speechPace, visualPresetId, includeCta }) });
     elements.input.value = "";
     elements.objective.value = "";
-    toast("Direção visual iniciada. A produção completa aguardará sua aprovação.");
+    toast("DireÃ§Ã£o visual iniciada. A produÃ§Ã£o completa aguardarÃ¡ sua aprovaÃ§Ã£o.");
     await refresh();
   } catch (error) {
     elements.formMessage.textContent = error.message;
@@ -356,18 +356,18 @@ elements.projects.addEventListener("click", async (event) => {
   try {
     if (opensPreview) {
       if (!editorWindow) throw new Error("O navegador bloqueou a nova aba. Permita pop-ups para abrir o editor.");
-      editorWindow.document.title = "Abrindo editor…";
-      editorWindow.document.body.textContent = "Preparando o HyperFrames Studio…";
-      if (actionLabel) actionLabel.textContent = "Abrindo…";
+      editorWindow.document.title = "Abrindo editorâ€¦";
+      editorWindow.document.body.textContent = "Preparando o HyperFrames Studioâ€¦";
+      if (actionLabel) actionLabel.textContent = "Abrindoâ€¦";
       const result = await api(`/api/projects/${project}/preview`, { method: "POST", body: "{}" });
       editorWindow.opener = null;
       editorWindow.location.href = result.url;
-      toast("Prévia aberta. Use o play do editor para assistir e revisar.");
+      toast("PrÃ©via aberta. Use o play do editor para assistir e revisar.");
     } else {
-      button.querySelector("span").textContent = "Renderizando…";
-      toast("Validação e renderização iniciadas. Isso pode levar alguns minutos.");
+      button.querySelector("span").textContent = "Renderizandoâ€¦";
+      toast("ValidaÃ§Ã£o e renderizaÃ§Ã£o iniciadas. Isso pode levar alguns minutos.");
       await api(`/api/projects/${project}/render`, { method: "POST", body: "{}" });
-      toast("Render adicionado à produção. O MP4 aparecerá quando estiver pronto.");
+      toast("Render adicionado Ã  produÃ§Ã£o. O MP4 aparecerÃ¡ quando estiver pronto.");
       await refresh();
     }
   } catch (error) {
@@ -392,8 +392,8 @@ elements.projects.addEventListener("click", (event) => {
   const preset = event.target.closest("[data-prompt-preset]");
   if (preset && state.command) {
     const instructions = preset.dataset.promptPreset === "continue"
-      ? "Continue a produção exatamente de onde parou. Preserve tudo que já está correto, conclua o que estiver incompleto, corrija os erros de validação, gere snapshots para revisão e rode hyperframes check até passar. Não renderize ainda."
-      : "Corrija todos os erros e avisos relevantes do hyperframes check. Preserve o roteiro, a voz e a identidade visual. Gere snapshots para revisão e rode o check novamente até passar. Não renderize ainda.";
+      ? "Continue a produÃ§Ã£o exatamente de onde parou. Preserve tudo que jÃ¡ estÃ¡ correto, conclua o que estiver incompleto, corrija os erros de validaÃ§Ã£o, gere snapshots para revisÃ£o e rode hyperframes check atÃ© passar. NÃ£o renderize ainda."
+      : "Corrija todos os erros e avisos relevantes do hyperframes check. Preserve o roteiro, a voz e a identidade visual. Gere snapshots para revisÃ£o e rode o check novamente atÃ© passar. NÃ£o renderize ainda.";
     state.command.instructions = instructions;
     const textarea = preset.closest("[data-command-form]")?.elements.instructions;
     if (textarea) {
@@ -416,7 +416,7 @@ elements.projects.addEventListener("submit", async (event) => {
   const aspectRatio = form.querySelector('input[type="radio"]:checked')?.value || "9:16";
   const includeCta = form.elements.includeCta.checked;
   submit.disabled = true;
-  submit.textContent = form.dataset.mode === "duplicate" ? "Criando…" : "Aplicando…";
+  submit.textContent = form.dataset.mode === "duplicate" ? "Criandoâ€¦" : "Aplicandoâ€¦";
   try {
     await api(`/api/projects/${form.dataset.project}/${form.dataset.mode}`, {
       method: "POST",
@@ -425,12 +425,12 @@ elements.projects.addEventListener("submit", async (event) => {
     const duplicated = form.dataset.mode === "duplicate";
     state.command = null;
     renderProjects();
-    toast(duplicated ? "Cópia iniciada. O projeto original não será alterado." : "Edição iniciada. Acompanhe as fases em Produção.");
+    toast(duplicated ? "CÃ³pia iniciada. O projeto original nÃ£o serÃ¡ alterado." : "EdiÃ§Ã£o iniciada. Acompanhe as fases em ProduÃ§Ã£o.");
     await refresh();
   } catch (error) {
     toast(error.message, true);
     submit.disabled = false;
-    submit.textContent = form.dataset.mode === "duplicate" ? "Criar cópia" : "Aplicar edição";
+    submit.textContent = form.dataset.mode === "duplicate" ? "Criar cÃ³pia" : "Aplicar ediÃ§Ã£o";
   }
 });
 
@@ -438,25 +438,25 @@ elements.jobs.addEventListener("click", async (event) => {
   const button = event.target.closest("button[data-job-action]");
   if (!button) return;
   const action = button.dataset.jobAction;
-  if (action === "cancel" && !window.confirm("Cancelar este trabalho agora? Os arquivos já produzidos serão preservados para inspeção.")) return;
+  if (action === "cancel" && !window.confirm("Cancelar este trabalho agora? Os arquivos jÃ¡ produzidos serÃ£o preservados para inspeÃ§Ã£o.")) return;
   const related = button.closest(".job")?.querySelectorAll("button[data-job-action]") || [button];
   related.forEach((item) => { item.disabled = true; });
   button.disabled = true;
   const label = button.querySelector("span");
-  if (label) label.textContent = action === "cancel" ? "Cancelando" : action === "restart" ? "Reiniciando…" : action === "approve-visual" ? "Iniciando produção…" : action === "regenerate-visual" ? "Atualizando…" : "Continuando…";
+  if (label) label.textContent = action === "cancel" ? "Cancelando" : action === "restart" ? "Reiniciandoâ€¦" : action === "approve-visual" ? "Iniciando produÃ§Ã£oâ€¦" : action === "regenerate-visual" ? "Atualizandoâ€¦" : "Continuandoâ€¦";
   try {
     if (action === "cancel") {
       await api(`/api/jobs/${button.dataset.job}/cancel`, { method: "POST", body: "{}" });
-      toast("Cancelamento solicitado. Os checkpoints concluídos serão preservados.");
+      toast("Cancelamento solicitado. Os checkpoints concluÃ­dos serÃ£o preservados.");
     } else if (action === "approve-visual") {
       await api(`/api/jobs/${button.dataset.job}/approve-visual`, { method: "POST", body: "{}" });
-      toast("Visual aprovado. A produção completa foi iniciada.");
+      toast("Visual aprovado. A produÃ§Ã£o completa foi iniciada.");
     } else if (action === "regenerate-visual") {
       await api(`/api/jobs/${button.dataset.job}/regenerate-visual`, { method: "POST", body: "{}" });
-      toast("Cena-piloto sendo atualizada com a versão atual do preset.");
+      toast("Cena-piloto sendo atualizada com a versÃ£o atual do preset.");
     } else {
       await api(`/api/jobs/${button.dataset.job}/retry`, { method: "POST", body: JSON.stringify({ mode: action === "restart" ? "restart" : "resume" }) });
-      toast(action === "restart" ? "Render completo reiniciado. Todas as fases serão executadas." : "Trabalho retomado. As etapas válidas serão reutilizadas.");
+      toast(action === "restart" ? "Render completo reiniciado. Todas as fases serÃ£o executadas." : "Trabalho retomado. As etapas vÃ¡lidas serÃ£o reutilizadas.");
     }
     await refresh();
   } catch (error) {

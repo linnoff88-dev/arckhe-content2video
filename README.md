@@ -1,4 +1,4 @@
-﻿# Content2Video INEMA
+# Content2Video ARCKHÉ
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -6,7 +6,7 @@ Um link entra, um vÃ­deo editÃ¡vel sai. O projeto lÃª uma pÃ¡gina, cria 
 
 O padrÃ£o atual Ã© vÃ­deo vertical em portuguÃªs brasileiro, com cerca de 1 minuto e 30% de tolerÃ¢ncia (42â€“78 s), voz fixa `pt-BR-FranciscaNeural` e nota mÃ­nima 8. A lÃ­ngua da pÃ¡gina de origem nÃ£o troca a voz: uma fonte em inglÃªs continua recebendo narraÃ§Ã£o pt-BR, salvo pedido explÃ­cito.
 
-[Abrir o guia visual](https://inematds.github.io/content2video/guia/) Â· [Plano do projeto](docs/plano_content2video_inema.md)
+[Abrir o guia visual](https://linnoff88-dev.github.io/ Â· [Plano do projeto](docs/plano_content2video_ARCKHÉ.md)
 
 VersÃ£o atual: `v1.06.00`. O histÃ³rico e as evoluÃ§Ãµes planejadas estÃ£o no [ROADMAP](ROADMAP.md).
 
@@ -60,7 +60,7 @@ codex login status
 ## InstalaÃ§Ã£o
 
 ```bash
-git clone https://github.com/inematds/content2video.git
+git clone https://github.com/linnoff88-dev/content2video.git
 cd content2video
 cp .env.example .env
 npm install
@@ -132,7 +132,7 @@ Na interface:
 3. Escolha **9:16 Vertical** (`1080 Ã— 1920`) ou **16:9 Horizontal** (`1920 Ã— 1080`).
 4. No dropdown **Jeito de falar**, escolha **Popular e simples**, **Conversa natural** ou **TÃ©cnico e detalhado**. O padrÃ£o popular usa frases curtas, palavras comuns e explica termos difÃ­ceis com exemplos.
 5. No dropdown **Ritmo da fala**, escolha **Calma** (`-10%`), **Natural** (`+0%`) ou **RÃ¡pida** (`+12%`).
-6. Mantenha **Adicionar CTA INEMA.CLUB ao final** marcado ou desmarque para produzir sem o encerramento.
+6. Mantenha **Adicionar CTA ARCKHÉ AI ao final** marcado ou desmarque para produzir sem o encerramento.
 7. Escolha o **Preset visual**. O padrÃ£o **AutomÃ¡tico â€” plano decide** analisa fonte, pÃºblico e formato para formular uma direÃ§Ã£o especÃ­fica; os demais presets aplicam contratos visuais definidos. Use **Editar preset em outra tela** para ajustar paleta, tipografia, composiÃ§Ã£o, movimento e mÃ­dia.
 8. Clique em **Criar direÃ§Ã£o visual**. O sistema pesquisa a fonte e prepara somente o briefing, storyboard e uma cena-piloto.
 9. No gate visual, confira a imagem. Use **Aprovar visual e produzir**, **Editar preset** ou **Atualizar cena-piloto**. Voz e cenas completas sÃ³ sÃ£o geradas depois da aprovaÃ§Ã£o.
@@ -259,15 +259,15 @@ Preserve o roteiro e a voz deste vÃ­deo e registre a referÃªncia no briefing
 
 ### CTA automÃ¡tico
 
-**Adicionar CTA INEMA.CLUB ao final** vem marcado por padrÃ£o na criaÃ§Ã£o, na ediÃ§Ã£o por prompt e na criaÃ§Ã£o de cÃ³pias. A escolha fica salva como `include_cta` no `meta.json` do projeto e aparece no card como **CTA no final** ou **Sem CTA**.
+**Adicionar CTA ARCKHÉ AI ao final** vem marcado por padrÃ£o na criaÃ§Ã£o, na ediÃ§Ã£o por prompt e na criaÃ§Ã£o de cÃ³pias. A escolha fica salva como `include_cta` no `meta.json` do projeto e aparece no card como **CTA no final** ou **Sem CTA**.
 
 Ao clicar em **Aprovar e renderizar**, o sistema renderiza a composiÃ§Ã£o editÃ¡vel e, quando a opÃ§Ã£o estÃ¡ ativa, anexa um encerramento de 5,5 segundos adequado ao formato escolhido. O CTA nÃ£o Ã© inserido nas cenas editÃ¡veis: ele Ã© unido somente ao MP4 final. Assim, pode ser ligado ou desligado em uma ediÃ§Ã£o futura sem alterar o conteÃºdo do vÃ­deo.
 
 Os arquivos reutilizados pelo render ficam em:
 
 ```text
-output/content2video/inema-club-cta/renders/inema-club-cta.mp4
-output/content2video/inema-club-cta/renders/inema-club-cta-16x9.mp4
+output/content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta.mp4
+output/content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta-16x9.mp4
 ```
 
 Durante o render, a interface mostra separadamente **Renderizando vÃ­deo** e **Adicionando CTA**. Se o CTA estiver desmarcado, essa etapa Ã© ignorada.
@@ -287,16 +287,16 @@ npm run video -- --help
 Crie um projeto a partir de uma URL. O Ãºltimo argumento, opcional, define o nome da pasta:
 
 ```bash
-npm run video:create -- https://www.inema.club/ inema-club-promo
+npm run video:create -- https://www.ARCKHÉ AI/ ARCKHÉ-club-promo
 ```
 
-O comando cria `output/content2video/inema-club-promo/`, gera o material editÃ¡vel e valida a composiÃ§Ã£o, mas nÃ£o renderiza automaticamente. Depois:
+O comando cria `output/content2video/ARCKHÉ-club-promo/`, gera o material editÃ¡vel e valida a composiÃ§Ã£o, mas nÃ£o renderiza automaticamente. Depois:
 
 ```bash
 npm run video:list
-npm run video:check -- inema-club-promo
-npm run video:preview -- inema-club-promo
-npm run video:render -- inema-club-promo
+npm run video:check -- ARCKHÉ-club-promo
+npm run video:preview -- ARCKHÉ-club-promo
+npm run video:render -- ARCKHÉ-club-promo
 ```
 
 O MP4 final fica em:
@@ -308,10 +308,10 @@ output/content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
 TambÃ©m Ã© possÃ­vel executar o HyperFrames diretamente dentro de qualquer vÃ­deo:
 
 ```bash
-cd output/content2video/inema-club-promo
+cd output/content2video/ARCKHÉ-club-promo
 npx --yes hyperframes@0.8.20 check
 npx --yes hyperframes@0.8.20 preview
-npx --yes hyperframes@0.8.20 render --quality high --output renders/inema-club-promo.mp4
+npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHÉ-club-promo.mp4
 ```
 
 ## OAuth da assinatura ou API
@@ -357,7 +357,7 @@ O `.env.example` reÃºne idioma, voz, duraÃ§Ã£o, tolerÃ¢ncia, nota mÃ­n
 
 ## Projetos de exemplo
 
-- `output/content2video/inema-club-promo`: vÃ­deo do INEMA.club;
+- `output/content2video/ARCKHÉ-club-promo`: vÃ­deo do ARCKHÉ AI;
 - `output/content2video/zuckerberg-anti-dolly-parton`: artigo em inglÃªs narrado com a mesma voz brasileira;
 - `output/content2video/mudancas-compostas`: MVP original de aproximadamente 1 minuto.
 
@@ -401,8 +401,8 @@ Os campos RECURSO e CORREÃ‡ÃƒO sÃ£o exibidos com dois dÃ­gitos, mas fic
 
 ## LicenÃ§a
 
-Uso interno e educacional INEMA. Verifique os direitos do conteÃºdo-fonte e das mÃ­dias antes de distribuir cada vÃ­deo.
+Uso interno e educacional ARCKHÉ. Verifique os direitos do conteÃºdo-fonte e das mÃ­dias antes de distribuir cada vÃ­deo.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
