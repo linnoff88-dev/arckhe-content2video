@@ -1,6 +1,6 @@
 # Content2Video ARCKHÉ
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 One link goes in; an editable video comes out. The project reads a page, creates a script, storyboard, narration, captions, and motion design in HyperFrames, makes everything available for review, and only then renders the MP4.
 
@@ -129,7 +129,7 @@ In the interface:
 
 1. Paste the page or article link.
 2. To guide the angle, fill in **Video objective**. This instruction supplements the link and defines the audience, focus, and message without replacing the sourceâ€™s facts.
-3. Choose **9:16 Vertical** (`1080 Ã— 1920`) or **16:9 Horizontal** (`1920 Ã— 1080`).
+3. Choose **9:16 Vertical** (`1080 ê— 1920`) or **16:9 Horizontal** (`1920 ê— 1080`).
 4. In the **Speaking style** dropdown, choose **Popular and simple**, **Natural conversation**, or **Technical and detailed**. The popular style uses short sentences and common words, and explains difficult terms with examples.
 5. In the **Speech pace** dropdown, choose **Calm** (`-10%`), **Natural** (`+0%`), or **Fast** (`+12%`).
 6. Leave **Add ARCKHÉ AI CTA at the end** checked, or uncheck it to produce the video without the closing.
@@ -351,8 +351,8 @@ These two options control the agent that builds the project. Neither activates v
 | Voice | `pt-BR-FranciscaNeural` via Edge TTS |
 | Duration | 60 s, accepted range of 42 to 78 s |
 | Minimum quality | 8 |
-| Format | 9:16, 1080 Ã— 1920, 30 fps |
-| Alternate format | 16:9, 1920 Ã— 1080, 30 fps |
+| Format | 9:16, 1080 ê— 1920, 30 fps |
+| Alternate format | 16:9, 1920 ê— 1080, 30 fps |
 | Render | High-quality MP4, after approval |
 
 ## Example projects

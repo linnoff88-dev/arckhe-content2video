@@ -35,7 +35,7 @@ function selectPreset(preset) {
   history.replaceState(null, "", `/presets.html?preset=${encodeURIComponent(preset.id)}`);
   for (const [name, value] of Object.entries(preset)) if (elements.form.elements[name]) elements.form.elements[name].value = value;
   elements.title.textContent = preset.name;
-  elements.message.textContent = "Nenhuma alteração.";
+  elements.message.textContent = "Nenhuma alteraçêo.";
   renderPresetList();
   renderPalette();
 }
@@ -65,13 +65,13 @@ function renderVideos() {
 elements.list.addEventListener("click", (event) => {
   const button = event.target.closest("[data-preset]");
   if (!button) return;
-  if (state.dirty && !confirm("Descartar as alterações ainda não salvas?")) return;
+  if (state.dirty && !confirm("Descartar as alterações ainda nêo salvas?")) return;
   selectPreset(state.presets.find((preset) => preset.id === button.dataset.preset));
 });
 
 elements.form.addEventListener("input", () => {
   state.dirty = true;
-  elements.message.textContent = "Alterações ainda não salvas.";
+  elements.message.textContent = "Alterações ainda nêo salvas.";
   elements.title.textContent = elements.form.elements.name.value || state.selected.name;
   renderPalette();
 });

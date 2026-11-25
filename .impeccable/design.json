@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-08-30T05:52:52-03:00",
-  "title": "Design System: Content2Video ARCKHÉ",
+  "title": "Design System: Content2Video ARCKHê",
   "extensions": {
     "colorMeta": {
       "navy-ink": { "role": "neutral", "displayName": "Tinta Marinho", "canonical": "#0b1021", "tonalRamp": ["oklch(15% 0.04 265)", "oklch(26% 0.04 265)", "oklch(38% 0.04 265)", "oklch(50% 0.04 265)", "oklch(62% 0.04 265)", "oklch(74% 0.04 265)", "oklch(86% 0.04 265)", "oklch(95% 0.04 265)"] },
       "navy-surface": { "role": "neutral", "displayName": "Mesa Marinho", "canonical": "#11182f", "tonalRamp": ["oklch(15% 0.05 265)", "oklch(26% 0.05 265)", "oklch(38% 0.05 265)", "oklch(50% 0.05 265)", "oklch(62% 0.05 265)", "oklch(74% 0.05 265)", "oklch(86% 0.05 265)", "oklch(95% 0.05 265)"] },
       "navy-raised": { "role": "neutral", "displayName": "Plano Elevado", "canonical": "#17213d", "tonalRamp": ["oklch(15% 0.06 265)", "oklch(26% 0.06 265)", "oklch(38% 0.06 265)", "oklch(50% 0.06 265)", "oklch(62% 0.06 265)", "oklch(74% 0.06 265)", "oklch(86% 0.06 265)", "oklch(95% 0.06 265)"] },
       "navy-hover": { "role": "neutral", "displayName": "Marinho de Passagem", "canonical": "#1d2948", "tonalRamp": ["oklch(15% 0.07 265)", "oklch(26% 0.07 265)", "oklch(38% 0.07 265)", "oklch(50% 0.07 265)", "oklch(62% 0.07 265)", "oklch(74% 0.07 265)", "oklch(86% 0.07 265)", "oklch(95% 0.07 265)"] },
-      "divider": { "role": "neutral", "displayName": "Divisor TÃ©cnico", "canonical": "#2a385a", "tonalRamp": ["oklch(15% 0.07 260)", "oklch(26% 0.07 260)", "oklch(38% 0.07 260)", "oklch(50% 0.07 260)", "oklch(62% 0.07 260)", "oklch(74% 0.07 260)", "oklch(86% 0.07 260)", "oklch(95% 0.07 260)"] },
+      "divider": { "role": "neutral", "displayName": "Divisor TêÂ©cnico", "canonical": "#2a385a", "tonalRamp": ["oklch(15% 0.07 260)", "oklch(26% 0.07 260)", "oklch(38% 0.07 260)", "oklch(50% 0.07 260)", "oklch(62% 0.07 260)", "oklch(74% 0.07 260)", "oklch(86% 0.07 260)", "oklch(95% 0.07 260)"] },
       "divider-bright": { "role": "neutral", "displayName": "Divisor Ativo", "canonical": "#3e5279", "tonalRamp": ["oklch(15% 0.08 260)", "oklch(26% 0.08 260)", "oklch(38% 0.08 260)", "oklch(50% 0.08 260)", "oklch(62% 0.08 260)", "oklch(74% 0.08 260)", "oklch(86% 0.08 260)", "oklch(95% 0.08 260)"] },
       "text-primary": { "role": "neutral", "displayName": "Papel Frio", "canonical": "#eef3ff", "tonalRamp": ["oklch(15% 0.02 260)", "oklch(26% 0.02 260)", "oklch(38% 0.02 260)", "oklch(50% 0.02 260)", "oklch(62% 0.02 260)", "oklch(74% 0.02 260)", "oklch(86% 0.02 260)", "oklch(95% 0.02 260)"] },
       "text-muted": { "role": "neutral", "displayName": "Azul de Apoio", "canonical": "#a9b6d0", "tonalRamp": ["oklch(15% 0.04 260)", "oklch(26% 0.04 260)", "oklch(38% 0.04 260)", "oklch(50% 0.04 260)", "oklch(62% 0.04 260)", "oklch(74% 0.04 260)", "oklch(86% 0.04 260)", "oklch(95% 0.04 260)"] },
@@ -17,29 +17,29 @@
       "cyan-hover": { "role": "primary", "displayName": "Ciano de Passagem", "canonical": "#66e8ff", "tonalRamp": ["oklch(15% 0.11 210)", "oklch(26% 0.11 210)", "oklch(38% 0.11 210)", "oklch(50% 0.11 210)", "oklch(62% 0.11 210)", "oklch(74% 0.11 210)", "oklch(86% 0.11 210)", "oklch(95% 0.11 210)"] },
       "progress-track": { "role": "neutral", "displayName": "Trilho de Progresso", "canonical": "#263451", "tonalRamp": ["oklch(15% 0.06 260)", "oklch(26% 0.06 260)", "oklch(38% 0.06 260)", "oklch(50% 0.06 260)", "oklch(62% 0.06 260)", "oklch(74% 0.06 260)", "oklch(86% 0.06 260)", "oklch(95% 0.06 260)"] },
       "ready": { "role": "secondary", "displayName": "Verde Pronto", "canonical": "#27dda1", "tonalRamp": ["oklch(15% 0.14 165)", "oklch(26% 0.14 165)", "oklch(38% 0.14 165)", "oklch(50% 0.14 165)", "oklch(62% 0.14 165)", "oklch(74% 0.14 165)", "oklch(86% 0.14 165)", "oklch(95% 0.14 165)"] },
-      "warning": { "role": "secondary", "displayName": "Ã‚mbar de AtenÃ§Ã£o", "canonical": "#ffca6a", "tonalRamp": ["oklch(15% 0.12 80)", "oklch(26% 0.12 80)", "oklch(38% 0.12 80)", "oklch(50% 0.12 80)", "oklch(62% 0.12 80)", "oklch(74% 0.12 80)", "oklch(86% 0.12 80)", "oklch(95% 0.12 80)"] },
+      "warning": { "role": "secondary", "displayName": "êâmbar de AtenêÂ§êÂ£o", "canonical": "#ffca6a", "tonalRamp": ["oklch(15% 0.12 80)", "oklch(26% 0.12 80)", "oklch(38% 0.12 80)", "oklch(50% 0.12 80)", "oklch(62% 0.12 80)", "oklch(74% 0.12 80)", "oklch(86% 0.12 80)", "oklch(95% 0.12 80)"] },
       "error": { "role": "secondary", "displayName": "Rosa de Erro", "canonical": "#ff7f8e", "tonalRamp": ["oklch(15% 0.14 15)", "oklch(26% 0.14 15)", "oklch(38% 0.14 15)", "oklch(50% 0.14 15)", "oklch(62% 0.14 15)", "oklch(74% 0.14 15)", "oklch(86% 0.14 15)", "oklch(95% 0.14 15)"] }
     },
     "typographyMeta": {
       "display": { "displayName": "Manchete Editorial", "purpose": "Promessa principal e impacto concentrado no intake." },
-      "headline": { "displayName": "CabeÃ§alho Operacional", "purpose": "TÃ­tulos dos painÃ©is de produÃ§Ã£o e biblioteca." },
-      "title": { "displayName": "TÃ­tulo de Projeto", "purpose": "Nome escaneÃ¡vel de cada artefato da filmoteca." },
-      "body": { "displayName": "Leitura Funcional", "purpose": "DescriÃ§Ã£o da proposta e mensagens contÃ­nuas." },
-      "label": { "displayName": "Controle e Estado", "purpose": "RÃ³tulos, aÃ§Ãµes e estados compactos." },
-      "job-title": { "displayName": "TÃ­tulo de Trabalho", "purpose": "IdentificaÃ§Ã£o truncÃ¡vel no trilho de produÃ§Ã£o." },
+      "headline": { "displayName": "CabeêÂ§alho Operacional", "purpose": "TêÂ­tulos dos painêÂ©is de produêÂ§êÂ£o e biblioteca." },
+      "title": { "displayName": "TêÂ­tulo de Projeto", "purpose": "Nome escaneêÂ¡vel de cada artefato da filmoteca." },
+      "body": { "displayName": "Leitura Funcional", "purpose": "DescriêÂ§êÂ£o da proposta e mensagens contêÂ­nuas." },
+      "label": { "displayName": "Controle e Estado", "purpose": "RêÂ³tulos, aêÂ§êÂµes e estados compactos." },
+      "job-title": { "displayName": "TêÂ­tulo de Trabalho", "purpose": "IdentificaêÂ§êÂ£o truncêÂ¡vel no trilho de produêÂ§êÂ£o." },
       "metadata": { "displayName": "Metadado", "purpose": "Etapas, datas, fatos e detalhes auxiliares." },
-      "state": { "displayName": "Estado Compacto", "purpose": "RÃ³tulo semÃ¢ntico em caixa alta dentro de uma linha contextual." }
+      "state": { "displayName": "Estado Compacto", "purpose": "RêÂ³tulo semêÂ¢ntico em caixa alta dentro de uma linha contextual." }
     },
     "shadows": [
-      { "name": "bench", "value": "0 18px 50px rgba(2, 6, 18, 0.36)", "purpose": "Separar formulÃ¡rio composto e painÃ©is principais do fundo." },
-      { "name": "poster", "value": "0 10px 26px rgba(2, 6, 18, 0.35)", "purpose": "Dar espessura mÃ­nima ao preview na proporÃ§Ã£o real do projeto." },
+      { "name": "bench", "value": "0 18px 50px rgba(2, 6, 18, 0.36)", "purpose": "Separar formulêÂ¡rio composto e painêÂ©is principais do fundo." },
+      { "name": "poster", "value": "0 10px 26px rgba(2, 6, 18, 0.35)", "purpose": "Dar espessura mêÂ­nima ao preview na proporêÂ§êÂ£o real do projeto." },
       { "name": "state", "value": "0 3px 12px currentColor", "purpose": "Sinal luminoso curto em pronto, erro e trabalho em curso." }
     ],
     "motion": [
       { "name": "state-fast", "value": "160ms ease", "purpose": "Hover, active e respostas de controles." },
-      { "name": "focus-standard", "value": "180ms ease", "purpose": "TransiÃ§Ã£o de borda e profundidade no campo composto." },
-      { "name": "working-scan", "value": "1.25s cubic-bezier(.2,.8,.2,1) infinite alternate", "purpose": "Linha luminosa que percorre o formulÃ¡rio durante a criaÃ§Ã£o." },
-      { "name": "job-progress", "value": "1.3s ease-in-out infinite alternate", "purpose": "Progresso indeterminado no trilho de produÃ§Ã£o." }
+      { "name": "focus-standard", "value": "180ms ease", "purpose": "TransiêÂ§êÂ£o de borda e profundidade no campo composto." },
+      { "name": "working-scan", "value": "1.25s cubic-bezier(.2,.8,.2,1) infinite alternate", "purpose": "Linha luminosa que percorre o formulêÂ¡rio durante a criaêÂ§êÂ£o." },
+      { "name": "job-progress", "value": "1.3s ease-in-out infinite alternate", "purpose": "Progresso indeterminado no trilho de produêÂ§êÂ£o." }
     ],
     "breakpoints": [
       { "name": "stack", "value": "980px" },
@@ -51,15 +51,15 @@
       "name": "Primary Action",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "AÃ§Ã£o dominante para iniciar uma produÃ§Ã£o a partir da URL.",
-      "html": "<button class=\"ds-primary-action\"><span>Gerar vÃ­deo</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h13M13 6l6 6-6 6\"/></svg></button>",
+      "description": "AêÂ§êÂ£o dominante para iniciar uma produêÂ§êÂ£o a partir da URL.",
+      "html": "<button class=\"ds-primary-action\"><span>Gerar vêÂ­deo</span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h13M13 6l6 6-6 6\"/></svg></button>",
       "css": ".ds-primary-action { min-height: 66px; padding: 0 22px; display: inline-flex; align-items: center; gap: 14px; border: 0; border-radius: 14px; background: var(--cyan, #00d9ff); color: var(--ink, #0b1021); font: 650 13px/1.2 'Hanken Grotesk', system-ui, sans-serif; cursor: pointer; transition: background 160ms ease, transform 160ms ease; } .ds-primary-action svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2; } .ds-primary-action:hover { background: #66e8ff; } .ds-primary-action:active { transform: translateY(1px); } .ds-primary-action:focus-visible { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; }"
     },
     {
       "name": "Secondary Action",
       "kind": "button",
       "refersTo": "button-secondary",
-      "description": "AÃ§Ã£o operacional para editar ou aprovar e renderizar.",
+      "description": "AêÂ§êÂ£o operacional para editar ou aprovar e renderizar.",
       "html": "<button class=\"ds-secondary-action\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m8 5 11 7-11 7V5Z\"/></svg><span>Aprovar e renderizar</span></button>",
       "css": ".ds-secondary-action { min-height: 44px; padding: 0 14px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--line-bright, #3e5279); border-radius: 12px; background: transparent; color: var(--text, #eef3ff); font: 550 13px/1.2 'Hanken Grotesk', system-ui, sans-serif; cursor: pointer; transition: border-color 160ms ease, background 160ms ease; } .ds-secondary-action svg { width: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; } .ds-secondary-action:hover { border-color: var(--cyan, #00d9ff); background: rgba(0,217,255,.07); } .ds-secondary-action:focus-visible { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; }"
     },
@@ -67,7 +67,7 @@
       "name": "Download Action",
       "kind": "button",
       "refersTo": "button-download",
-      "description": "AÃ§Ã£o de entrega disponÃ­vel apenas quando o MP4 estÃ¡ pronto.",
+      "description": "AêÂ§êÂ£o de entrega disponêÂ­vel apenas quando o MP4 estêÂ¡ pronto.",
       "html": "<a class=\"ds-download-action\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v12m-5-5 5 5 5-5M5 21h14\"/></svg><span>Baixar</span></a>",
       "css": ".ds-download-action { min-height: 44px; padding: 0 14px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid transparent; border-radius: 12px; background: var(--text, #eef3ff); color: var(--ink, #0b1021); font: 550 13px/1.2 'Hanken Grotesk', system-ui, sans-serif; text-decoration: none; transition: background 160ms ease; } .ds-download-action svg { width: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; } .ds-download-action:hover { background: var(--cyan-soft, #8cecff); } .ds-download-action:focus-visible { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; }"
     },
@@ -76,93 +76,93 @@
       "kind": "input",
       "refersTo": "input-url",
       "description": "Campo composto largo que inicia o fluxo com um link.",
-      "html": "<label class=\"ds-url-label\" for=\"ds-url\">Link de origem</label><div class=\"ds-url-control\"><input id=\"ds-url\" type=\"url\" placeholder=\"https://exemplo.com/materia\"><button>Gerar vÃ­deo</button></div>",
+      "html": "<label class=\"ds-url-label\" for=\"ds-url\">Link de origem</label><div class=\"ds-url-control\"><input id=\"ds-url\" type=\"url\" placeholder=\"https://exemplo.com/materia\"><button>Gerar vêÂ­deo</button></div>",
       "css": ".ds-url-label { display: block; margin-bottom: 10px; color: var(--cyan-soft, #8cecff); font: 650 13px/1.2 'Hanken Grotesk', system-ui, sans-serif; } .ds-url-control { display: grid; grid-template-columns: 1fr auto; overflow: hidden; border: 1px solid var(--line-bright, #3e5279); border-radius: 14px; background: var(--surface, #11182f); box-shadow: 0 18px 50px rgba(2,6,18,.36); transition: border-color 180ms ease, box-shadow 180ms ease; } .ds-url-control:focus-within { border-color: var(--cyan, #00d9ff); box-shadow: 0 18px 52px rgba(0,217,255,.11); } .ds-url-control input { min-width: 260px; min-height: 66px; padding: 0 20px; border: 0; outline: 0; background: transparent; color: var(--text, #eef3ff); font: 400 16px/1.55 'Hanken Grotesk', system-ui, sans-serif; } .ds-url-control input::placeholder { color: #7886a6; } .ds-url-control button { min-height: 66px; padding: 0 22px; border: 0; background: var(--cyan, #00d9ff); color: var(--ink, #0b1021); font-weight: 650; cursor: pointer; } .ds-url-control button:hover { background: #66e8ff; }"
     },
     {
       "name": "Format Selector",
       "kind": "chip",
       "refersTo": "format-option",
-      "description": "Grupo de rÃ¡dio explÃ­cito para escolher 9:16 ou 16:9 com alvo mÃ­nimo de 44px.",
-      "html": "<fieldset class=\"ds-format-picker\"><legend>Formato do vÃ­deo</legend><label><input type=\"radio\" name=\"ds-format\" checked><span><i class=\"ds-format-vertical\" aria-hidden=\"true\"></i>9:16 <small>Vertical</small></span></label><label><input type=\"radio\" name=\"ds-format\"><span><i class=\"ds-format-horizontal\" aria-hidden=\"true\"></i>16:9 <small>Horizontal</small></span></label></fieldset>",
+      "description": "Grupo de rêÂ¡dio explêÂ­cito para escolher 9:16 ou 16:9 com alvo mêÂ­nimo de 44px.",
+      "html": "<fieldset class=\"ds-format-picker\"><legend>Formato do vêÂ­deo</legend><label><input type=\"radio\" name=\"ds-format\" checked><span><i class=\"ds-format-vertical\" aria-hidden=\"true\"></i>9:16 <small>Vertical</small></span></label><label><input type=\"radio\" name=\"ds-format\"><span><i class=\"ds-format-horizontal\" aria-hidden=\"true\"></i>16:9 <small>Horizontal</small></span></label></fieldset>",
       "css": ".ds-format-picker { margin: 0; padding: 0; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; border: 0; color: var(--muted, #a9b6d0); font: 400 12px/1.45 'Hanken Grotesk', system-ui, sans-serif; } .ds-format-picker legend { float: left; margin-right: 6px; } .ds-format-picker label { cursor: pointer; } .ds-format-picker input { position: absolute; opacity: 0; pointer-events: none; } .ds-format-picker label > span { min-height: 44px; padding: 0 11px; display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line, #2a385a); border-radius: 12px; transition: border-color 160ms ease, background 160ms ease, color 160ms ease; } .ds-format-picker input:checked + span { border-color: var(--cyan, #00d9ff); background: rgba(0,217,255,.08); color: var(--text, #eef3ff); } .ds-format-picker input:focus-visible + span { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; } .ds-format-picker i { display: inline-block; border: 1.5px solid currentColor; border-radius: 3px; } .ds-format-vertical { width: 7px; height: 12px; } .ds-format-horizontal { width: 13px; height: 8px; } .ds-format-picker small { color: inherit; font-size: 11px; opacity: .76; }"
     },
     {
       "name": "System Ready State",
       "kind": "chip",
       "refersTo": "system-state-ready",
-      "description": "Estado compacto que combina ponto semÃ¢ntico e rÃ³tulo explÃ­cito.",
-      "html": "<div class=\"ds-system-state ds-is-ready\"><span class=\"ds-status-dot\" aria-hidden=\"true\"></span><span class=\"ds-auth-detail\">Codex OAuth pronto Â· pt-BR-FranciscaNeural</span><span class=\"ds-auth-short\">Pronto</span></div>",
+      "description": "Estado compacto que combina ponto semêÂ¢ntico e rêÂ³tulo explêÂ­cito.",
+      "html": "<div class=\"ds-system-state ds-is-ready\"><span class=\"ds-status-dot\" aria-hidden=\"true\"></span><span class=\"ds-auth-detail\">Codex OAuth pronto êÂ· pt-BR-FranciscaNeural</span><span class=\"ds-auth-short\">Pronto</span></div>",
       "css": ".ds-system-state { display: inline-flex; align-items: center; gap: 9px; color: var(--muted, #a9b6d0); font: 400 13px/1.2 'Hanken Grotesk', system-ui, sans-serif; } .ds-status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted, #a9b6d0); } .ds-is-ready .ds-status-dot { background: var(--green, #27dda1); box-shadow: 0 3px 12px rgba(39,221,161,.45); } .ds-auth-short { display: none; } @media (max-width: 680px) { .ds-auth-detail { display: none; } .ds-auth-short { display: inline; } }"
     },
     {
       "name": "Production Job",
       "kind": "card",
       "refersTo": "card-panel",
-      "description": "Linha compacta do trilho de produÃ§Ã£o com fases, estado, formato, progresso e cancelamento legÃ­veis.",
-      "html": "<article class=\"ds-job\"><div class=\"ds-job-top\"><strong>Projeto Editorial</strong><span class=\"ds-job-state\">Em andamento</span></div><p>Gerando narraÃ§Ã£o e preparando cenas</p><ol class=\"ds-job-phases\"><li class=\"ds-done\">Roteiro</li><li class=\"ds-current\">NarraÃ§Ã£o</li><li>ComposiÃ§Ã£o</li></ol><div class=\"ds-job-progress\" aria-label=\"Em andamento\"><i></i></div><div class=\"ds-job-actions\"><span>Novo vÃ­deo Â· 9:16</span><button>Cancelar</button></div></article>",
+      "description": "Linha compacta do trilho de produêÂ§êÂ£o com fases, estado, formato, progresso e cancelamento legêÂ­veis.",
+      "html": "<article class=\"ds-job\"><div class=\"ds-job-top\"><strong>Projeto Editorial</strong><span class=\"ds-job-state\">Em andamento</span></div><p>Gerando narraêÂ§êÂ£o e preparando cenas</p><ol class=\"ds-job-phases\"><li class=\"ds-done\">Roteiro</li><li class=\"ds-current\">NarraêÂ§êÂ£o</li><li>ComposiêÂ§êÂ£o</li></ol><div class=\"ds-job-progress\" aria-label=\"Em andamento\"><i></i></div><div class=\"ds-job-actions\"><span>Novo vêÂ­deo êÂ· 9:16</span><button>Cancelar</button></div></article>",
       "css": ".ds-job { width: min(340px,100%); padding: 20px 24px; border-bottom: 1px solid var(--line, #2a385a); background: var(--surface, #11182f); color: var(--text, #eef3ff); font-family: 'Hanken Grotesk', system-ui, sans-serif; } .ds-job-top,.ds-job-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; } .ds-job strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; } .ds-job-state { flex: none; color: var(--cyan-soft, #8cecff); font-size: 11px; font-weight: 650; text-transform: uppercase; letter-spacing: .04em; } .ds-job p { margin: 8px 0 0; color: var(--muted, #a9b6d0); font-size: 12px; line-height: 1.45; } .ds-job-phases { margin: 15px 0 0; padding: 0; display: grid; gap: 7px; list-style: none; } .ds-job-phases li { display: grid; grid-template-columns: 10px 1fr; align-items: center; gap: 8px; color: #7886a6; font-size: 11px; } .ds-job-phases li::before { content: ''; width: 7px; height: 7px; border: 1px solid var(--line-bright, #3e5279); border-radius: 50%; } .ds-job-phases .ds-done::before { border-color: var(--green, #27dda1); background: var(--green, #27dda1); } .ds-job-phases .ds-current { color: var(--text, #eef3ff); font-weight: 600; } .ds-job-phases .ds-current::before { border-color: var(--cyan, #00d9ff); background: var(--cyan, #00d9ff); } .ds-job-progress { height: 3px; margin-top: 16px; overflow: hidden; border-radius: 3px; background: #263451; } .ds-job-progress i { display: block; width: 34%; height: 100%; background: var(--cyan, #00d9ff); animation: ds-job-progress 1.3s ease-in-out infinite alternate; } .ds-job-actions { margin-top: 14px; color: var(--muted, #a9b6d0); font-size: 11px; } .ds-job-actions button { min-height: 44px; padding: 0 10px; border: 1px solid rgba(255,127,142,.42); border-radius: 12px; background: transparent; color: var(--red, #ff7f8e); cursor: pointer; } .ds-job-actions button:hover { border-color: var(--red, #ff7f8e); background: rgba(255,127,142,.08); } .ds-job-actions button:focus-visible { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; } @keyframes ds-job-progress { to { transform: translateX(195%); } } @media (prefers-reduced-motion: reduce) { .ds-job-progress i { animation-duration: .01ms; animation-iteration-count: 1; } }"
     },
     {
       "name": "Format-Honest Film Row",
       "kind": "custom",
       "refersTo": "project-row",
-      "description": "Linha de filmoteca com pÃ´ster na proporÃ§Ã£o real, metadados e aÃ§Ãµes inequÃ­vocas.",
-      "html": "<article class=\"ds-project ds-horizontal\"><div class=\"ds-project-poster\"><span>â–¶</span></div><div class=\"ds-project-body\"><h3>Manifesto ARCKHÉ</h3><p>28,4 MB Â· MP4 pronto Â· 16:9</p></div><button class=\"ds-project-action\">Editar com prompt</button></article>",
+      "description": "Linha de filmoteca com pêÂ´ster na proporêÂ§êÂ£o real, metadados e aêÂ§êÂµes inequêÂ­vocas.",
+      "html": "<article class=\"ds-project ds-horizontal\"><div class=\"ds-project-poster\"><span>ê¢âÂ¶</span></div><div class=\"ds-project-body\"><h3>Manifesto ARCKHê</h3><p>28,4 MB êÂ· MP4 pronto êÂ· 16:9</p></div><button class=\"ds-project-action\">Editar com prompt</button></article>",
       "css": ".ds-project { min-height: 184px; padding: 18px 24px; display: grid; grid-template-columns: 92px minmax(0,1fr) auto; gap: 22px; align-items: center; border-bottom: 1px solid var(--line, #2a385a); background: var(--surface, #11182f); color: var(--text, #eef3ff); font-family: 'Hanken Grotesk', system-ui, sans-serif; transition: background 160ms ease; } .ds-project.ds-horizontal { grid-template-columns: 132px minmax(0,1fr) auto; } .ds-project:hover { background: var(--surface-hover, #1d2948); } .ds-project-poster { width: 92px; aspect-ratio: 9/16; display: grid; place-items: center; overflow: hidden; border-radius: 12px; background: #202b49; color: var(--cyan, #00d9ff); box-shadow: 0 10px 26px rgba(2,6,18,.35); font: 400 20px/1 Anton, sans-serif; } .ds-horizontal .ds-project-poster { width: 132px; aspect-ratio: 16/9; } .ds-project-body { min-width: 0; } .ds-project h3 { margin: 0 0 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 19px; letter-spacing: -.02em; } .ds-project p { margin: 0; color: var(--muted, #a9b6d0); font-size: 12px; } .ds-project-action { min-height: 44px; padding: 0 14px; border: 1px solid rgba(0,217,255,.44); border-radius: 12px; background: transparent; color: var(--cyan-soft, #8cecff); font-size: 13px; font-weight: 550; cursor: pointer; } .ds-project-action:hover { border-color: var(--cyan, #00d9ff); background: rgba(0,217,255,.07); } .ds-project-action:focus-visible { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; }"
     },
     {
       "name": "Inline Project Command",
       "kind": "custom",
       "refersTo": "panel-command",
-      "description": "Painel local para editar por prompt ou criar uma cÃ³pia sem alterar o original.",
-      "html": "<form class=\"ds-project-command\"><div><h4>Criar uma cÃ³pia com instruÃ§Ãµes</h4><p>O original fica intacto. A nova versÃ£o recebe somente as mudanÃ§as que vocÃª descrever.</p></div><textarea placeholder=\"Descreva as mudanÃ§as e o que deve permanecer.\"></textarea><div class=\"ds-command-actions\"><button type=\"button\">Fechar</button><button type=\"submit\">Criar cÃ³pia</button></div></form>",
+      "description": "Painel local para editar por prompt ou criar uma cêÂ³pia sem alterar o original.",
+      "html": "<form class=\"ds-project-command\"><div><h4>Criar uma cêÂ³pia com instruêÂ§êÂµes</h4><p>O original fica intacto. A nova versêÂ£o recebe somente as mudanêÂ§as que vocêÂª descrever.</p></div><textarea placeholder=\"Descreva as mudanêÂ§as e o que deve permanecer.\"></textarea><div class=\"ds-command-actions\"><button type=\"button\">Fechar</button><button type=\"submit\">Criar cêÂ³pia</button></div></form>",
       "css": ".ds-project-command { width: min(680px,100%); padding: 20px; display: grid; gap: 14px 18px; border-top: 1px solid var(--line, #2a385a); border-radius: 12px; background: var(--surface-raised, #17213d); color: var(--text, #eef3ff); font-family: 'Hanken Grotesk', system-ui, sans-serif; } .ds-project-command h4 { margin: 0 0 5px; font-size: 14px; } .ds-project-command p { margin: 0; color: var(--muted, #a9b6d0); font-size: 12px; line-height: 1.45; } .ds-project-command textarea { min-height: 104px; resize: vertical; padding: 14px 16px; border: 1px solid var(--line-bright, #3e5279); border-radius: 12px; outline: 0; background: var(--ink, #0b1021); color: var(--text, #eef3ff); font: 400 16px/1.5 'Hanken Grotesk', system-ui, sans-serif; } .ds-project-command textarea:focus { border-color: var(--cyan, #00d9ff); } .ds-project-command textarea:focus-visible { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; } .ds-command-actions { display: flex; justify-content: flex-end; gap: 9px; } .ds-command-actions button { min-height: 44px; padding: 0 14px; border: 1px solid var(--line-bright, #3e5279); border-radius: 12px; background: transparent; color: var(--muted, #a9b6d0); cursor: pointer; } .ds-command-actions button[type='submit'] { padding: 0 16px; border-color: transparent; background: var(--cyan, #00d9ff); color: var(--ink, #0b1021); font-weight: 650; } .ds-command-actions button:hover { color: var(--text, #eef3ff); } .ds-command-actions button[type='submit']:hover { background: var(--cyan-soft, #8cecff); color: var(--ink, #0b1021); } .ds-command-actions button:focus-visible { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; }"
     },
     {
       "name": "Workbench Panel",
       "kind": "card",
       "refersTo": "card-panel",
-      "description": "Recipiente fosco com cabeÃ§alho e divisÃ³ria tÃ©cnica.",
-      "html": "<section class=\"ds-panel\"><header><div><h2>ProduÃ§Ã£o</h2><p>Etapas em andamento</p></div><button aria-label=\"Atualizar\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7\"/></svg></button></header><div class=\"ds-panel-empty\">Nenhuma produÃ§Ã£o nesta sessÃ£o.</div></section>",
+      "description": "Recipiente fosco com cabeêÂ§alho e divisêÂ³ria têÂ©cnica.",
+      "html": "<section class=\"ds-panel\"><header><div><h2>ProduêÂ§êÂ£o</h2><p>Etapas em andamento</p></div><button aria-label=\"Atualizar\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7\"/></svg></button></header><div class=\"ds-panel-empty\">Nenhuma produêÂ§êÂ£o nesta sessêÂ£o.</div></section>",
       "css": ".ds-panel { width: min(380px,100%); overflow: hidden; border-radius: 14px; background: var(--surface, #11182f); color: var(--text, #eef3ff); box-shadow: 0 18px 50px rgba(2,6,18,.36); font-family: 'Hanken Grotesk', system-ui, sans-serif; } .ds-panel header { padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line, #2a385a); } .ds-panel h2 { margin: 0 0 5px; font-size: 20px; letter-spacing: -.02em; } .ds-panel p { margin: 0; color: var(--muted, #a9b6d0); font-size: 12px; } .ds-panel button { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 12px; background: transparent; color: var(--muted, #a9b6d0); cursor: pointer; } .ds-panel button:hover { background: var(--surface-hover, #1d2948); } .ds-panel button:focus-visible { outline: 3px solid var(--cyan-soft, #8cecff); outline-offset: 3px; } .ds-panel svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; } .ds-panel-empty { min-height: 150px; padding: 32px; display: grid; place-items: center; color: var(--muted, #a9b6d0); text-align: center; font-size: 13px; }"
     }
   ],
   "narrative": {
     "northStar": "A Bancada Editorial",
-    "overview": "Content2Video ARCKHÉ Ã© uma bancada de operaÃ§Ã£o editorial: escura, precisa e silenciosa, com a energia do ciano reservada para decisÃµes, foco e progresso. A interface deve parecer uma ferramenta de produÃ§Ã£o madura â€” superfÃ­cies azul-marinho foscas, divisÃ³rias finas, densidade controlada e hierarquia imediatamente legÃ­vel â€” sem ornamentaÃ§Ã£o que dispute atenÃ§Ã£o com a URL, o estado do trabalho ou o preview do vÃ­deo.\n\nO fluxo visual Ã© intake-first. A entrada ampla reÃºne URL e formato; abaixo dela, o trilho de produÃ§Ã£o explica cada fase e a filmoteca oferece os artefatos acionÃ¡veis no enquadramento real do projeto. Em telas estreitas, essa mesma ordem vira uma pilha contÃ­nua, preservando prioridade, legibilidade e acesso Ã s aÃ§Ãµes.",
+    "overview": "Content2Video ARCKHê êÂ© uma bancada de operaêÂ§êÂ£o editorial: escura, precisa e silenciosa, com a energia do ciano reservada para decisêÂµes, foco e progresso. A interface deve parecer uma ferramenta de produêÂ§êÂ£o madura ê¢â¬â superfêÂ­cies azul-marinho foscas, divisêÂ³rias finas, densidade controlada e hierarquia imediatamente legêÂ­vel ê¢â¬â sem ornamentaêÂ§êÂ£o que dispute atenêÂ§êÂ£o com a URL, o estado do trabalho ou o preview do vêÂ­deo.\n\nO fluxo visual êÂ© intake-first. A entrada ampla reêÂºne URL e formato; abaixo dela, o trilho de produêÂ§êÂ£o explica cada fase e a filmoteca oferece os artefatos acionêÂ¡veis no enquadramento real do projeto. Em telas estreitas, essa mesma ordem vira uma pilha contêÂ­nua, preservando prioridade, legibilidade e acesso êÂ s aêÂ§êÂµes.",
     "keyCharacteristics": [
-      "Azul-marinho profundo e ciano editorial de alta precisÃ£o.",
-      "Anton apenas para a manchete; Hanken Grotesk conduz toda a operaÃ§Ã£o.",
-      "SuperfÃ­cies foscas, divisÃ³rias finas, cantos controlados e profundidade pontual.",
-      "Estados neutro, em curso, cancelado, pronto e erro combinam cor, texto e forma â€” nunca apenas cor.",
-      "Entrada por URL e formato primeiro, produÃ§Ã£o em trilho compacto e filmoteca acionÃ¡vel."
+      "Azul-marinho profundo e ciano editorial de alta precisêÂ£o.",
+      "Anton apenas para a manchete; Hanken Grotesk conduz toda a operaêÂ§êÂ£o.",
+      "SuperfêÂ­cies foscas, divisêÂ³rias finas, cantos controlados e profundidade pontual.",
+      "Estados neutro, em curso, cancelado, pronto e erro combinam cor, texto e forma ê¢â¬â nunca apenas cor.",
+      "Entrada por URL e formato primeiro, produêÂ§êÂ£o em trilho compacto e filmoteca acionêÂ¡vel."
     ],
     "rules": [
-      { "name": "The Signal Rarity Rule", "body": "O ciano forte aparece apenas onde uma aÃ§Ã£o, foco ou progresso precisa vencer a hierarquia.", "section": "colors" },
-      { "name": "The Semantic State Rule", "body": "Neutro, em curso, cancelamento, pronto e erro mantÃªm papÃ©is estÃ¡veis; cada estado repete seu significado em texto ou forma alÃ©m da cor.", "section": "colors" },
-      { "name": "The One Poster Voice Rule", "body": "Anton Ã© uma voz de manchete, nunca uma fonte de interface; Hanken Grotesk assume tudo o que o usuÃ¡rio precisa operar ou comparar.", "section": "typography" },
-      { "name": "The Intake-First Rule", "body": "A URL e sua aÃ§Ã£o permanecem acima do acompanhamento e da biblioteca em qualquer largura.", "section": "layout" },
-      { "name": "The Format-Honest Film Library Rule", "body": "Projetos sÃ£o linhas editoriais com pÃ´ster na proporÃ§Ã£o real â€” 9:16 ou 16:9 â€”, tÃ­tulo, metadados e aÃ§Ãµes; nÃ£o se convertem em uma grade de thumbnails genÃ©rica.", "section": "layout" },
-      { "name": "The Controlled Depth Rule", "body": "ElevaÃ§Ã£o pertence a recipientes, previews e estados ativos; linhas de lista permanecem planas e separadas por divisores.", "section": "elevation" },
+      { "name": "The Signal Rarity Rule", "body": "O ciano forte aparece apenas onde uma aêÂ§êÂ£o, foco ou progresso precisa vencer a hierarquia.", "section": "colors" },
+      { "name": "The Semantic State Rule", "body": "Neutro, em curso, cancelamento, pronto e erro mantêÂªm papêÂ©is estêÂ¡veis; cada estado repete seu significado em texto ou forma alêÂ©m da cor.", "section": "colors" },
+      { "name": "The One Poster Voice Rule", "body": "Anton êÂ© uma voz de manchete, nunca uma fonte de interface; Hanken Grotesk assume tudo o que o usuêÂ¡rio precisa operar ou comparar.", "section": "typography" },
+      { "name": "The Intake-First Rule", "body": "A URL e sua aêÂ§êÂ£o permanecem acima do acompanhamento e da biblioteca em qualquer largura.", "section": "layout" },
+      { "name": "The Format-Honest Film Library Rule", "body": "Projetos sêÂ£o linhas editoriais com pêÂ´ster na proporêÂ§êÂ£o real ê¢â¬â 9:16 ou 16:9 ê¢â¬â, têÂ­tulo, metadados e aêÂ§êÂµes; nêÂ£o se convertem em uma grade de thumbnails genêÂ©rica.", "section": "layout" },
+      { "name": "The Controlled Depth Rule", "body": "ElevaêÂ§êÂ£o pertence a recipientes, previews e estados ativos; linhas de lista permanecem planas e separadas por divisores.", "section": "elevation" },
       { "name": "The Fourteen-Pixel Surface Rule", "body": "Recipientes principais compartilham o mesmo raio de 14px para parecerem partes da mesma bancada.", "section": "shapes" }
     ],
     "dos": [
-      "Do preservar a ordem intake, produÃ§Ã£o e filmoteca em desktop e mobile.",
-      "Do usar Ciano de Sinal para aÃ§Ã£o, foco e progresso, mantendo-o raro no restante da tela.",
-      "Do combinar toda semÃ¢ntica de andamento, cancelamento, pronto ou erro com rÃ³tulo textual, Ã­cone, barra ou outra forma nÃ£o cromÃ¡tica.",
-      "Do apresentar pÃ´steres em 9:16 ou 16:9 sem falsificar a proporÃ§Ã£o e manter aÃ§Ãµes inequÃ­vocas como â€œEditarâ€, â€œEditar com promptâ€, â€œCriar cÃ³piaâ€, â€œAprovar e renderizarâ€ e â€œBaixarâ€.",
-      "Do afirmar no painel de cÃ³pia que o original permanece intacto e distinguir esse fluxo da ediÃ§Ã£o do projeto atual.",
-      "Do respeitar foco visÃ­vel, alvos mÃ­nimos de 44px e preferÃªncia por movimento reduzido."
+      "Do preservar a ordem intake, produêÂ§êÂ£o e filmoteca em desktop e mobile.",
+      "Do usar Ciano de Sinal para aêÂ§êÂ£o, foco e progresso, mantendo-o raro no restante da tela.",
+      "Do combinar toda semêÂ¢ntica de andamento, cancelamento, pronto ou erro com rêÂ³tulo textual, êÂ­cone, barra ou outra forma nêÂ£o cromêÂ¡tica.",
+      "Do apresentar pêÂ´steres em 9:16 ou 16:9 sem falsificar a proporêÂ§êÂ£o e manter aêÂ§êÂµes inequêÂ­vocas como ê¢â¬ÅEditarê¢â¬Â, ê¢â¬ÅEditar com promptê¢â¬Â, ê¢â¬ÅCriar cêÂ³piaê¢â¬Â, ê¢â¬ÅAprovar e renderizarê¢â¬Â e ê¢â¬ÅBaixarê¢â¬Â.",
+      "Do afirmar no painel de cêÂ³pia que o original permanece intacto e distinguir esse fluxo da ediêÂ§êÂ£o do projeto atual.",
+      "Do respeitar foco visêÂ­vel, alvos mêÂ­nimos de 44px e preferêÂªncia por movimento reduzido."
     ],
     "donts": [
-      "Don't trocar as superfÃ­cies foscas por vidro brilhante, gradientes decorativos ou cartÃµes flutuantes em excesso.",
-      "Don't usar Anton em botÃµes, metadados, estados ou conteÃºdo operacional.",
-      "Don't transformar a filmoteca editorial em uma grade genÃ©rica de capas.",
-      "Don't recortar ou apresentar um projeto 16:9 como se fosse um pÃ´ster vertical.",
+      "Don't trocar as superfêÂ­cies foscas por vidro brilhante, gradientes decorativos ou cartêÂµes flutuantes em excesso.",
+      "Don't usar Anton em botêÂµes, metadados, estados ou conteêÂºdo operacional.",
+      "Don't transformar a filmoteca editorial em uma grade genêÂ©rica de capas.",
+      "Don't recortar ou apresentar um projeto 16:9 como se fosse um pêÂ´ster vertical.",
       "Don't esconder fases, estado de cancelamento ou se um comando por prompt altera o projeto atual ou preserva o original.",
       "Don't depender apenas de verde, rosa ou ciano para comunicar estado.",
-      "Don't deixar ornamento competir com URL, status, preview ou aÃ§Ã£o principal."
+      "Don't deixar ornamento competir com URL, status, preview ou aêÂ§êÂ£o principal."
     ]
   }
 }

@@ -28,7 +28,7 @@ mkdir -p "$RUNTIME_DIR"
 if [[ -f "$PID_FILE" ]]; then
   pid="$(<"$PID_FILE")"
   if [[ "$pid" =~ ^[0-9]+$ ]] && kill -0 "$pid" 2>/dev/null; then
-    echo "Content2Video já está em execução (PID $pid)."
+    echo "Content2Video já está em execuçêo (PID $pid)."
     exit 0
   fi
   rm -f -- "$PID_FILE"
@@ -57,5 +57,5 @@ for _ in {1..50}; do
   sleep 0.2
 done
 
-echo "O processo iniciou, mas não respondeu a tempo. Consulte $LOG_FILE" >&2
+echo "O processo iniciou, mas nêo respondeu a tempo. Consulte $LOG_FILE" >&2
 exit 1
