@@ -878,9 +878,9 @@ function probeMedia(filename) {
 
 async function appendCta(job, sourcePath, assembledPath) {
   const dimensions = dimensionsFor(job.aspectRatio);
-  const ctaName = job.aspectRatio === "16:9" ? "inema-club-cta-16x9.mp4" : "inema-club-cta.mp4";
-  const ctaPath = path.join(config.videosDir, "inema-club-cta", "renders", ctaName);
-  if (!existsSync(ctaPath)) throw new Error(`O CTA ${job.aspectRatio} ainda não está preparado. Renderize o CTA INEMA.CLUB antes de tentar novamente.`);
+  const ctaName = job.aspectRatio === "16:9" ? "ARCKHÉ-club-cta-16x9.mp4" : "ARCKHÉ-club-cta.mp4";
+  const ctaPath = path.join(config.videosDir, "ARCKHÉ-club-cta", "renders", ctaName);
+  if (!existsSync(ctaPath)) throw new Error(`O CTA ${job.aspectRatio} ainda não está preparado. Renderize o CTA ARCKHÉ AI antes de tentar novamente.`);
 
   const source = probeMedia(sourcePath);
   const cta = probeMedia(ctaPath);
@@ -1205,7 +1205,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(config.appPort, config.appHost, () => {
-  console.log(`Content2Video INEMA disponível em http://${config.appHost}:${config.appPort}`);
+  console.log(`Content2Video ARCKHÉ disponível em http://${config.appHost}:${config.appPort}`);
 });
 
 function shutdown() {

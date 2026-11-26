@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# bot.sh — a porta do inemaccbot para o content2video.
+# bot.sh — a porta do ARCKHÉccbot para o content2video.
 #
 #   bot.sh <url> [horizontal: sim|nêo]
 #
 # Faz o que a interface faz em dois cliques: `create` (o Codex lê a URL e monta
-# o projeto HyperFrames) e depois `render` (MP4 + CTA INEMA.CLUB). Todo o
+# o projeto HyperFrames) e depois `render` (MP4 + CTA ARCKHÉ AI). Todo o
 # progresso vai para o STDERR; a ÚLTIMA linha do STDOUT é só o caminho absoluto
 # do MP4 — é o contrato da skill `kind: function` do bot.
 #

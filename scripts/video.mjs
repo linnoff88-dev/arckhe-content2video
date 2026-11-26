@@ -132,7 +132,7 @@ async function runHyperFrames(action, slug) {
     await run("npx", ["--yes", "hyperframes@0.8.20", "check"], projectDir);
     await run("npx", ["--yes", "hyperframes@0.8.20", "render", "--quality", settings.renderQuality, "--output", sourcePath], projectDir);
     if (includeCta) {
-      console.log("\nAdicionando CTA INEMA.CLUB...");
+      console.log("\nAdicionando CTA ARCKHÉ AI...");
       await appendCta(sourcePath, finalPath, metadata.aspect_ratio || settings.aspectRatio);
     }
   } finally {
@@ -161,8 +161,8 @@ async function appendCta(sourcePath, finalPath, aspectRatio) {
   const horizontal = aspectRatio === "16:9";
   const width = horizontal ? 1920 : 1080;
   const height = horizontal ? 1080 : 1920;
-  const ctaName = horizontal ? "inema-club-cta-16x9.mp4" : "inema-club-cta.mp4";
-  const ctaPath = path.join(settings.videosDir, "inema-club-cta", "renders", ctaName);
+  const ctaName = horizontal ? "ARCKHÉ-club-cta-16x9.mp4" : "ARCKHÉ-club-cta.mp4";
+  const ctaPath = path.join(settings.videosDir, "ARCKHÉ-club-cta", "renders", ctaName);
   if (!existsSync(ctaPath)) throw new Error(`O CTA ${aspectRatio} ainda não está preparado.`);
   const source = probeMedia(sourcePath);
   const cta = probeMedia(ctaPath);
@@ -232,7 +232,7 @@ function numberSetting(name, fallback) {
 }
 
 function showHelp() {
-  console.log(`Content2Video INEMA\n\n` +
+  console.log(`Content2Video ARCKHÉ\n\n` +
     `  npm run video:create -- <url> [slug]  cria o projeto sem renderizar\n` +
     `  npm run video:list                     lista os projetos e MP4s\n` +
     `  npm run video:check -- <slug>           valida a composição\n` +
