@@ -6,7 +6,7 @@ Entra un enlace, sale un video editable. El proyecto lee una pêÂ¡gina, crea
 
 El estêÂ¡ndar actual es un video vertical en portuguêÂ©s brasileêÂ±o, de aproximadamente 1 minuto y con un 30% de tolerancia (42ê¢â¬â78 s), voz fija `pt-BR-FranciscaNeural` y calificaciêÂ³n mêÂ­nima de 8. El idioma de la pêÂ¡gina de origen no cambia la voz: una fuente en inglêÂ©s sigue recibiendo narraciêÂ³n en pt-BR, salvo que se solicite explêÂ­citamente lo contrario.
 
-[Abrir la guêÂ­a visual](https://linnoff88-dev.github.io/ êÂ· [Plan del proyecto](docs/plano_content2video_ARCKHê.md)
+[Abrir la guêÂ­a visual](https://linnoff88-dev.github.io/arckhe-content2video/ êÂ· [Plan del proyecto](docs/plano_content2video_ARCKHê.md)
 
 VersiêÂ³n actual: `v1.06.00`. El historial y las evoluciones planificadas estêÂ¡n en el [ROADMAP](ROADMAP.md).
 
@@ -60,7 +60,7 @@ codex login status
 ## InstalaciêÂ³n
 
 ```bash
-git clone https://github.com/linnoff88-dev/content2video.git
+git clone https://github.com/linnoff88-dev/arckhe-content2video.git
 cd content2video
 cp .env.example .env
 npm install
@@ -150,11 +150,11 @@ Cada trabajo muestra su tipo, formato, tiempo total, fase actual y cuêÂ¡nto
 
 La interfaz usa la actividad mêÂ¡s reciente del generador para evitar anunciar la validaciêÂ³n mientras todavêÂ­a se construyen las escenas. Un trabajo solo se completa cuando `index.html` contiene una composiciêÂ³n armada; el archivo inicial vacêÂ­o no habilita el editor.
 
-La cancelaciêÂ³n conserva los archivos generados hasta ese momento para inspeccionarlos o reanudar el trabajo. El historial de trabajos permanece en memoria durante la sesiêÂ³n actual del servidor; al reiniciar la aplicaciêÂ³n, se borra la lista de jobs, pero los proyectos y los archivos permanecen en `output/content2video/`.
+La cancelaciêÂ³n conserva los archivos generados hasta ese momento para inspeccionarlos o reanudar el trabajo. El historial de trabajos permanece en memoria durante la sesiêÂ³n actual del servidor; al reiniciar la aplicaciêÂ³n, se borra la lista de jobs, pero los proyectos y los archivos permanecen en `output/arckhe-content2video/`.
 
 Cuando falla o se cancela un render, los archivos vêÂ¡lidos quedan como puntos de control en `.runtime/render-staging/`. Durante la misma sesiêÂ³n del servidor, la acciêÂ³n **Continuar desde donde quedêÂ³** reutiliza esos archivos y omite la validaciêÂ³n, el renderizado o el CTA que ya se hayan completado. Las fases omitidas aparecen como **reutilizada** y no reciben un nuevo tiempo.
 
-Este es el comportamiento predeterminado: continuar aprovecha lo que ya estêÂ¡ listo. Usa **Rehacer render completo** solo cuando quieras descartar el punto de control de ese intento y volver a ejecutar todas las fases. Cuando el MP4 se guarda correctamente en `output/content2video/<projeto>/renders/`, se eliminan los puntos de control temporales.
+Este es el comportamiento predeterminado: continuar aprovecha lo que ya estêÂ¡ listo. Usa **Rehacer render completo** solo cuando quieras descartar el punto de control de ese intento y volver a ejecutar todas las fases. Cuando el MP4 se guarda correctamente en `output/arckhe-content2video/<projeto>/renders/`, se eliminan los puntos de control temporales.
 
 ### Editar visualmente o con prompt
 
@@ -266,8 +266,8 @@ Al hacer clic en **Aprobar y renderizar**, el sistema renderiza la composiciê
 Los archivos reutilizados por el render estêÂ¡n en:
 
 ```text
-output/content2video/ARCKHê-club-cta/renders/ARCKHê-club-cta.mp4
-output/content2video/ARCKHê-club-cta/renders/ARCKHê-club-cta-16x9.mp4
+output/arckhe-content2video/ARCKHê-club-cta/renders/ARCKHê-club-cta.mp4
+output/arckhe-content2video/ARCKHê-club-cta/renders/ARCKHê-club-cta-16x9.mp4
 ```
 
 Durante el render, la interfaz muestra por separado **Renderizando video** y **Agregando CTA**. Si el CTA estêÂ¡ desmarcado, se omite esta etapa.
@@ -290,7 +290,7 @@ Crea un proyecto a partir de una URL. El êÂºltimo argumento, opcional, defi
 npm run video:create -- https://www.ARCKHê AI/ ARCKHê-club-promo
 ```
 
-El comando crea `output/content2video/ARCKHê-club-promo/`, genera el material editable y valida la composiciêÂ³n, pero no la renderiza automêÂ¡ticamente. DespuêÂ©s:
+El comando crea `output/arckhe-content2video/ARCKHê-club-promo/`, genera el material editable y valida la composiciêÂ³n, pero no la renderiza automêÂ¡ticamente. DespuêÂ©s:
 
 ```bash
 npm run video:list
@@ -302,13 +302,13 @@ npm run video:render -- ARCKHê-club-promo
 El MP4 final queda en:
 
 ```text
-output/content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
+output/arckhe-content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
 ```
 
 TambiêÂ©n es posible ejecutar HyperFrames directamente dentro de cualquier video:
 
 ```bash
-cd output/content2video/ARCKHê-club-promo
+cd output/arckhe-content2video/ARCKHê-club-promo
 npx --yes hyperframes@0.8.20 check
 npx --yes hyperframes@0.8.20 preview
 npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHê-club-promo.mp4
@@ -357,15 +357,15 @@ Estas dos opciones controlan el agente que construye el proyecto. Ninguna de ell
 
 ## Proyectos de ejemplo
 
-- `output/content2video/ARCKHê-club-promo`: video de ARCKHê AI;
-- `output/content2video/zuckerberg-anti-dolly-parton`: artêÂ­culo en inglêÂ©s narrado con la misma voz brasileêÂ±a;
-- `output/content2video/mudancas-compostas`: MVP original de aproximadamente 1 minuto.
+- `output/arckhe-content2video/ARCKHê-club-promo`: video de ARCKHê AI;
+- `output/arckhe-content2video/zuckerberg-anti-dolly-parton`: artêÂ­culo en inglêÂ©s narrado con la misma voz brasileêÂ±a;
+- `output/arckhe-content2video/mudancas-compostas`: MVP original de aproximadamente 1 minuto.
 
 Para validar un ejemplo completo:
 
 ```bash
 npm run video:check -- mudancas-compostas
-ffprobe output/content2video/mudancas-compostas/renders/mudancas-compostas.mp4
+ffprobe output/arckhe-content2video/mudancas-compostas/renders/mudancas-compostas.mp4
 ```
 
 ## Estructura
@@ -377,7 +377,7 @@ docs/                        plan e informe del MVP
 scripts/video.mjs            comandos de terminal
 start.sh                     inicia el servidor en segundo plano
 stop.sh                      detiene de forma segura la instancia iniciada
-output/content2video/<projeto>/  fuentes editables, medios, capturas y renders
+output/arckhe-content2video/<projeto>/  fuentes editables, medios, capturas y renders
 .runtime/                    PID y registro locales, ignorados por Git
 .env.example                 configuraciêÂ³n de referencia segura
 ```

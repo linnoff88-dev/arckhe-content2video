@@ -13,7 +13,7 @@ narraçêo em português brasileiro e legendas sincronizadas palavra a palavra.
 
 Arquivo final:
 
-`output/content2video/mudancas-compostas/renders/mudancas-compostas.mp4`
+`output/arckhe-content2video/mudancas-compostas/renders/mudancas-compostas.mp4`
 
 ## Validaçêo técnica
 

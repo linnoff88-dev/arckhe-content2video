@@ -54,7 +54,7 @@
       "id": "dados-em-foco",
       "name": "Dados em Foco",
       "description": "NêÂºmeros como narrativa, com contexto, comparaêÂ§êÂ£o e fontes sempre visêÂ­veis.",
-      "palette": "Azul-petrêÂ³leo #0F2A3D, azul #38BDF8, verde #34D399, papel #F1F5F9 e coral #FB7185 somente para quedas ou alertas.",
+      "palette": "Azul-petrêÂ³leo #0F2A3D, azul #697B93, verde #34D399, papel #F1F5F9 e coral #FB7185 somente para quedas ou alertas.",
       "typography": "NêÂºmeros grandes em sans-serif condensada; unidades, perêÂ­odos e fontes em texto funcional. Escalas e legendas nunca dependem apenas de cor.",
       "composition": "Uma mêÂ©trica principal por momento, seguida de referêÂªncia e consequêÂªncia. GrêÂ¡ficos ocupam espaêÂ§o dominante e mantêÂªm eixos honestos.",
       "motion": "Contagens curtas, barras e linhas construêÂ­das no sentido da leitura. ComparaêÂ§êÂµes preservam a mesma escala durante a transiêÂ§êÂ£o.",

@@ -3,7 +3,7 @@
   "rota": "skill",
   "command": "content2video",
   "repo": {
-    "url": "https://github.com/linnoff88-dev/content2video",
+    "url": "https://github.com/linnoff88-dev/arckhe-content2video",
     "commit": "12b885c",
     "pasta": "content2video"
   },

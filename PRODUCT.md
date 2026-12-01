@@ -24,7 +24,7 @@ Une geraçêo orientada por link, padrões editoriais ARCKH�, ediçêo no Hype
 
 ## Operating Context
 
-A aplicaçêo roda em `192.168.2.99:3080`, reutiliza o OAuth salvo no Codex CLI por padrêo, aceita OpenAI API opcional pelo `.env`, cria projetos locais dentro de `output/content2video/` e entrega arquivos em `renders/`.
+A aplicaçêo roda em `192.168.2.99:3080`, reutiliza o OAuth salvo no Codex CLI por padrêo, aceita OpenAI API opcional pelo `.env`, cria projetos locais dentro de `output/arckhe-content2video/` e entrega arquivos em `renders/`.
 
 ## Capabilities and Constraints
 
@@ -45,8 +45,8 @@ Nome Content2Video ARCKH�. Preservar o padrêo editorial ARCKH� e a consist�
 
 ## Evidence on Hand
 
-- Projetos HyperFrames locais em `output/content2video/`.
-- Vídeo promocional ARCKH� e seus ativos em `output/content2video/ARCKH�-club-promo/`.
+- Projetos HyperFrames locais em `output/arckhe-content2video/`.
+- Vídeo promocional ARCKH� e seus ativos em `output/arckhe-content2video/ARCKH�-club-promo/`.
 - Plano original em `docs/plano_content2video_ARCKH�.md`.
 - Defaults executáveis em `config/production-defaults.json` e `.env`.
 

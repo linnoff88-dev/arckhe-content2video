@@ -23,5 +23,5 @@ Os valores executáveis ficam em `config/production-defaults.json`.
 
 ## Diretório de saída
 
-- Todo projeto de vídeo é local e deve ser criado em `output/content2video/`.
-- Nêo rastreie no Git o conteúdo de `videos/` nem de `output/content2video/`.
+- Todo projeto de vídeo é local e deve ser criado em `output/arckhe-content2video/`.
+- Nêo rastreie no Git o conteúdo de `videos/` nem de `output/arckhe-content2video/`.

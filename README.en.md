@@ -6,7 +6,7 @@ One link goes in; an editable video comes out. The project reads a page, creates
 
 The current default is a vertical video in Brazilian Portuguese, about 1 minute long with 30% tolerance (42â€“78 s), using the fixed voice `pt-BR-FranciscaNeural` and a minimum score of 8. The source pageâ€™s language does not change the voice: an English source still gets pt-BR narration unless explicitly requested otherwise.
 
-[Open the visual guide](https://linnoff88-dev.github.io/ Â· [Project plan](docs/plano_content2video_ARCKHÉ.md)
+[Open the visual guide](https://linnoff88-dev.github.io/arckhe-content2video/ Â· [Project plan](docs/plano_content2video_ARCKHÉ.md)
 
 Current version: `v1.06.00`. The history and planned updates are in the [ROADMAP](ROADMAP.md).
 
@@ -60,7 +60,7 @@ codex login status
 ## Installation
 
 ```bash
-git clone https://github.com/linnoff88-dev/content2video.git
+git clone https://github.com/linnoff88-dev/arckhe-content2video.git
 cd content2video
 cp .env.example .env
 npm install
@@ -150,11 +150,11 @@ Each job shows its type, format, total time, current phase, and time spent on ea
 
 The interface uses the generatorâ€™s latest activity to avoid announcing validation while scenes are still being built. A job is complete only when `index.html` contains a finished composition; an empty initial file does not unlock the editor.
 
-Canceling preserves the files produced up to that point for inspection or resuming. The job history stays in memory during the current server session; restarting the application clears the job list, but projects and files remain in `output/content2video/`.
+Canceling preserves the files produced up to that point for inspection or resuming. The job history stays in memory during the current server session; restarting the application clears the job list, but projects and files remain in `output/arckhe-content2video/`.
 
 When a render fails or is canceled, valid files remain as checkpoints in `.runtime/render-staging/`. During the same server session, **Continue where you left off** reuses these files and skips validation, rendering, or CTA steps that have already been completed. Skipped phases appear as **reused** and do not get a new duration.
 
-This is the default behavior: continuing reuses what is already ready. Use **Redo full render** only when you want to discard that attemptâ€™s checkpoint and run all phases again. After the MP4 is successfully saved to `output/content2video/<projeto>/renders/`, temporary checkpoints are removed.
+This is the default behavior: continuing reuses what is already ready. Use **Redo full render** only when you want to discard that attemptâ€™s checkpoint and run all phases again. After the MP4 is successfully saved to `output/arckhe-content2video/<projeto>/renders/`, temporary checkpoints are removed.
 
 ### Edit visually or with a prompt
 
@@ -266,8 +266,8 @@ When you click **Approve and render**, the system renders the editable compositi
 The files reused by the render are located at:
 
 ```text
-output/content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta.mp4
-output/content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta-16x9.mp4
+output/arckhe-content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta.mp4
+output/arckhe-content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta-16x9.mp4
 ```
 
 During rendering, the interface separately shows **Rendering video** and **Adding CTA**. If the CTA is unchecked, this step is skipped.
@@ -290,7 +290,7 @@ Create a project from a URL. The final, optional argument sets the folder name:
 npm run video:create -- https://www.ARCKHÉ AI/ ARCKHÉ-club-promo
 ```
 
-The command creates `output/content2video/ARCKHÉ-club-promo/`, generates the editable material, and validates the composition, but does not render automatically. Then:
+The command creates `output/arckhe-content2video/ARCKHÉ-club-promo/`, generates the editable material, and validates the composition, but does not render automatically. Then:
 
 ```bash
 npm run video:list
@@ -302,13 +302,13 @@ npm run video:render -- ARCKHÉ-club-promo
 The final MP4 is located at:
 
 ```text
-output/content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
+output/arckhe-content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
 ```
 
 You can also run HyperFrames directly inside any video project:
 
 ```bash
-cd output/content2video/ARCKHÉ-club-promo
+cd output/arckhe-content2video/ARCKHÉ-club-promo
 npx --yes hyperframes@0.8.20 check
 npx --yes hyperframes@0.8.20 preview
 npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHÉ-club-promo.mp4
@@ -357,15 +357,15 @@ These two options control the agent that builds the project. Neither activates v
 
 ## Example projects
 
-- `output/content2video/ARCKHÉ-club-promo`: ARCKHÉ AI video;
-- `output/content2video/zuckerberg-anti-dolly-parton`: English article narrated with the same Brazilian voice;
-- `output/content2video/mudancas-compostas`: original MVP of approximately 1 minute.
+- `output/arckhe-content2video/ARCKHÉ-club-promo`: ARCKHÉ AI video;
+- `output/arckhe-content2video/zuckerberg-anti-dolly-parton`: English article narrated with the same Brazilian voice;
+- `output/arckhe-content2video/mudancas-compostas`: original MVP of approximately 1 minute.
 
 To validate a complete example:
 
 ```bash
 npm run video:check -- mudancas-compostas
-ffprobe output/content2video/mudancas-compostas/renders/mudancas-compostas.mp4
+ffprobe output/arckhe-content2video/mudancas-compostas/renders/mudancas-compostas.mp4
 ```
 
 ## Structure
@@ -377,7 +377,7 @@ docs/                        MVP plan and report
 scripts/video.mjs            terminal commands
 start.sh                     starts the server in the background
 stop.sh                      safely stops the instance it started
-output/content2video/<projeto>/  editable sources, media, snapshots, and renders
+output/arckhe-content2video/<projeto>/  editable sources, media, snapshots, and renders
 .runtime/                    local PID and log, ignored by Git
 .env.example                 safe reference configuration
 ```

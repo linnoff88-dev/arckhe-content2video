@@ -47,6 +47,6 @@ SLUG="${BASE}-$(date +%Y%m%d-%H%M%S)"
 node scripts/video.mjs create "$URL" "$SLUG" >&2
 node scripts/video.mjs render "$SLUG" >&2
 
-SAIDA="$PWD/output/content2video/$SLUG/renders/$SLUG.mp4"
+SAIDA="$PWD/output/arckhe-content2video/$SLUG/renders/$SLUG.mp4"
 [ -s "$SAIDA" ] || { echo "render terminou mas o MP4 nêo está em $SAIDA" >&2; exit 1; }
 echo "$SAIDA"

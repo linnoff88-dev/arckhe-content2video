@@ -727,7 +727,7 @@ Isso evita gastar recursos gerando um vêÂ­deo 1080p que serêÂ¡ descart
 ## 16. OrganizaêÂ§êÂ£o do projeto
 
 ```text
-content2video/
+arckhe-content2video/
 ê¢âÅê¢ââ¬ê¢ââ¬ apps/
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ web/
 ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ api/
