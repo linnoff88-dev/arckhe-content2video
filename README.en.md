@@ -266,8 +266,8 @@ When you click **Approve and render**, the system renders the editable compositi
 The files reused by the render are located at:
 
 ```text
-output/arckhe-content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta.mp4
-output/arckhe-content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta-16x9.mp4
+output/arckhe-content2video/ARCKHÉ AI-cta/renders/ARCKHÉ AI-cta.mp4
+output/arckhe-content2video/ARCKHÉ AI-cta/renders/ARCKHÉ AI-cta-16x9.mp4
 ```
 
 During rendering, the interface separately shows **Rendering video** and **Adding CTA**. If the CTA is unchecked, this step is skipped.
@@ -287,16 +287,16 @@ npm run video -- --help
 Create a project from a URL. The final, optional argument sets the folder name:
 
 ```bash
-npm run video:create -- https://www.ARCKHÉ AI/ ARCKHÉ-club-promo
+npm run video:create -- https://www.ARCKHÉ AI/ ARCKHÉ AI-promo
 ```
 
-The command creates `output/arckhe-content2video/ARCKHÉ-club-promo/`, generates the editable material, and validates the composition, but does not render automatically. Then:
+The command creates `output/arckhe-content2video/ARCKHÉ AI-promo/`, generates the editable material, and validates the composition, but does not render automatically. Then:
 
 ```bash
 npm run video:list
-npm run video:check -- ARCKHÉ-club-promo
-npm run video:preview -- ARCKHÉ-club-promo
-npm run video:render -- ARCKHÉ-club-promo
+npm run video:check -- ARCKHÉ AI-promo
+npm run video:preview -- ARCKHÉ AI-promo
+npm run video:render -- ARCKHÉ AI-promo
 ```
 
 The final MP4 is located at:
@@ -308,10 +308,10 @@ output/arckhe-content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
 You can also run HyperFrames directly inside any video project:
 
 ```bash
-cd output/arckhe-content2video/ARCKHÉ-club-promo
+cd output/arckhe-content2video/ARCKHÉ AI-promo
 npx --yes hyperframes@0.8.20 check
 npx --yes hyperframes@0.8.20 preview
-npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHÉ-club-promo.mp4
+npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHÉ AI-promo.mp4
 ```
 
 ## Subscription OAuth or API
@@ -357,7 +357,7 @@ These two options control the agent that builds the project. Neither activates v
 
 ## Example projects
 
-- `output/arckhe-content2video/ARCKHÉ-club-promo`: ARCKHÉ AI video;
+- `output/arckhe-content2video/ARCKHÉ AI-promo`: ARCKHÉ AI video;
 - `output/arckhe-content2video/zuckerberg-anti-dolly-parton`: English article narrated with the same Brazilian voice;
 - `output/arckhe-content2video/mudancas-compostas`: original MVP of approximately 1 minute.
 

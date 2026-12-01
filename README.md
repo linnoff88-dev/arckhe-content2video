@@ -268,8 +268,8 @@ Ao clicar em **Aprovar e renderizar**, o sistema renderiza a composição editá
 Os arquivos reutilizados pelo render ficam em:
 
 ```text
-output/arckhe-content2video/arckhe-club-cta/renders/arckhe-club-cta.mp4
-output/arckhe-content2video/arckhe-club-cta/renders/arckhe-club-cta-16x9.mp4
+output/arckhe-content2video/ARCKHÉ AI-cta/renders/ARCKHÉ AI-cta.mp4
+output/arckhe-content2video/ARCKHÉ AI-cta/renders/ARCKHÉ AI-cta-16x9.mp4
 ```
 
 Durante o render, a interface mostra separadamente **Renderizando vídeo** e **Adicionando CTA**. Se o CTA estiver desmarcado, essa etapa é ignorada.
@@ -289,16 +289,16 @@ npm run video -- --help
 Crie um projeto a partir de uma URL. O último argumento, opcional, define o nome da pasta:
 
 ```bash
-npm run video:create -- https://linnoff88-dev.github.io/arckhe-content2video/ arckhe-club-promo
+npm run video:create -- https://linnoff88-dev.github.io/arckhe-content2video/ ARCKHÉ AI-promo
 ```
 
-O comando cria `output/arckhe-content2video/arckhe-club-promo/`, gera o material editável e valida a composição, mas não renderiza automaticamente. Depois:
+O comando cria `output/arckhe-content2video/ARCKHÉ AI-promo/`, gera o material editável e valida a composição, mas não renderiza automaticamente. Depois:
 
 ```bash
 npm run video:list
-npm run video:check -- arckhe-club-promo
-npm run video:preview -- arckhe-club-promo
-npm run video:render -- arckhe-club-promo
+npm run video:check -- ARCKHÉ AI-promo
+npm run video:preview -- ARCKHÉ AI-promo
+npm run video:render -- ARCKHÉ AI-promo
 ```
 
 O MP4 final fica em:
@@ -310,10 +310,10 @@ output/arckhe-content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
 Também é possível executar o HyperFrames diretamente dentro de qualquer vídeo:
 
 ```bash
-cd output/arckhe-content2video/arckhe-club-promo
+cd output/arckhe-content2video/ARCKHÉ AI-promo
 npx --yes hyperframes@0.8.20 check
 npx --yes hyperframes@0.8.20 preview
-npx --yes hyperframes@0.8.20 render --quality high --output renders/arckhe-club-promo.mp4
+npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHÉ AI-promo.mp4
 ```
 
 ## OAuth da assinatura ou API
@@ -359,7 +359,7 @@ O `.env.example` reúne idioma, voz, duração, tolerância, nota mínima, forma
 
 ## Projetos de exemplo
 
-- `output/arckhe-content2video/arckhe-club-promo`: vídeo do ARCKHÉ AI.club;
+- `output/arckhe-content2video/ARCKHÉ AI-promo`: vídeo do ARCKHÉ AI;
 - `output/arckhe-content2video/zuckerberg-anti-dolly-parton`: artigo em inglês narrado com a mesma voz brasileira;
 - `output/arckhe-content2video/mudancas-compostas`: MVP original de aproximadamente 1 minuto.
 
