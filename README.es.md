@@ -1,4 +1,4 @@
-# Content2Video ARCKHê
+# Content2Video ARCKHÉ
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -6,7 +6,7 @@ Entra un enlace, sale un video editable. El proyecto lee una pêÂ¡gina, crea
 
 El estêÂ¡ndar actual es un video vertical en portuguêÂ©s brasileêÂ±o, de aproximadamente 1 minuto y con un 30% de tolerancia (42ê¢â¬â78 s), voz fija `pt-BR-FranciscaNeural` y calificaciêÂ³n mêÂ­nima de 8. El idioma de la pêÂ¡gina de origen no cambia la voz: una fuente en inglêÂ©s sigue recibiendo narraciêÂ³n en pt-BR, salvo que se solicite explêÂ­citamente lo contrario.
 
-[Abrir la guêÂ­a visual](https://linnoff88-dev.github.io/arckhe-content2video/ êÂ· [Plan del proyecto](docs/plano_content2video_ARCKHê.md)
+[Abrir la guêÂ­a visual](https://linnoff88-dev.github.io/arckhe-content2video/ êÂ· [Plan del proyecto](docs/plano_content2video_ARCKHÉ.md)
 
 VersiêÂ³n actual: `v1.06.00`. El historial y las evoluciones planificadas estêÂ¡n en el [ROADMAP](ROADMAP.md).
 
@@ -132,7 +132,7 @@ En la interfaz:
 3. Elige **9:16 Vertical** (`1080 êâ 1920`) o **16:9 Horizontal** (`1920 êâ 1080`).
 4. En el menêÂº desplegable **Forma de hablar**, elige **Popular y sencillo**, **ConversaciêÂ³n natural** o **TêÂ©cnico y detallado**. El estilo popular predeterminado usa frases cortas y palabras comunes, y explica los têÂ©rminos difêÂ­ciles con ejemplos.
 5. En el menêÂº desplegable **Ritmo del habla**, elige **Tranquilo** (`-10%`), **Natural** (`+0%`) o **RêÂ¡pido** (`+12%`).
-6. Deja marcada la opciêÂ³n **Agregar CTA ARCKHê AI al final** o desmêÂ¡rcala para crear el video sin el cierre.
+6. Deja marcada la opciêÂ³n **Agregar CTA ARCKHÉ AI al final** o desmêÂ¡rcala para crear el video sin el cierre.
 7. Elige el **Preset visual**. El predeterminado **AutomêÂ¡tico ê¢â¬â el plan decide** analiza la fuente, el pêÂºblico y el formato para definir una direcciêÂ³n especêÂ­fica; los demêÂ¡s presets aplican lineamientos visuales definidos. Usa **Editar preset en otra pantalla** para ajustar la paleta, la tipografêÂ­a, la composiciêÂ³n, el movimiento y los medios.
 8. Haz clic en **Crear direcciêÂ³n visual**. El sistema investiga la fuente y prepara solo el briefing, el storyboard y una escena piloto.
 9. En la etapa de revisiêÂ³n visual, comprueba la imagen. Usa **Aprobar visual y producir**, **Editar preset** o **Actualizar escena piloto**. La voz y las escenas completas solo se generan despuêÂ©s de la aprobaciêÂ³n.
@@ -259,15 +259,15 @@ Conserva el guion y la voz de este video, y registra la referencia en el briefin
 
 ### CTA automêÂ¡tico
 
-La opciêÂ³n **Agregar CTA ARCKHê AI al final** viene marcada de forma predeterminada al crear un proyecto, editar con prompt y crear copias. La elecciêÂ³n se guarda como `include_cta` en el `meta.json` del proyecto y aparece en la tarjeta como **CTA al final** o **Sin CTA**.
+La opciêÂ³n **Agregar CTA ARCKHÉ AI al final** viene marcada de forma predeterminada al crear un proyecto, editar con prompt y crear copias. La elecciêÂ³n se guarda como `include_cta` en el `meta.json` del proyecto y aparece en la tarjeta como **CTA al final** o **Sin CTA**.
 
 Al hacer clic en **Aprobar y renderizar**, el sistema renderiza la composiciêÂ³n editable y, si la opciêÂ³n estêÂ¡ activa, adjunta un cierre de 5,5 segundos adecuado al formato elegido. El CTA no se inserta en las escenas editables: se une solo al MP4 final. AsêÂ­, se puede activar o desactivar en una ediciêÂ³n futura sin cambiar el contenido del video.
 
 Los archivos reutilizados por el render estêÂ¡n en:
 
 ```text
-output/arckhe-content2video/ARCKHê-club-cta/renders/ARCKHê-club-cta.mp4
-output/arckhe-content2video/ARCKHê-club-cta/renders/ARCKHê-club-cta-16x9.mp4
+output/arckhe-content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta.mp4
+output/arckhe-content2video/ARCKHÉ-club-cta/renders/ARCKHÉ-club-cta-16x9.mp4
 ```
 
 Durante el render, la interfaz muestra por separado **Renderizando video** y **Agregando CTA**. Si el CTA estêÂ¡ desmarcado, se omite esta etapa.
@@ -287,16 +287,16 @@ npm run video -- --help
 Crea un proyecto a partir de una URL. El êÂºltimo argumento, opcional, define el nombre de la carpeta:
 
 ```bash
-npm run video:create -- https://www.ARCKHê AI/ ARCKHê-club-promo
+npm run video:create -- https://www.ARCKHÉ AI/ ARCKHÉ-club-promo
 ```
 
-El comando crea `output/arckhe-content2video/ARCKHê-club-promo/`, genera el material editable y valida la composiciêÂ³n, pero no la renderiza automêÂ¡ticamente. DespuêÂ©s:
+El comando crea `output/arckhe-content2video/ARCKHÉ-club-promo/`, genera el material editable y valida la composiciêÂ³n, pero no la renderiza automêÂ¡ticamente. DespuêÂ©s:
 
 ```bash
 npm run video:list
-npm run video:check -- ARCKHê-club-promo
-npm run video:preview -- ARCKHê-club-promo
-npm run video:render -- ARCKHê-club-promo
+npm run video:check -- ARCKHÉ-club-promo
+npm run video:preview -- ARCKHÉ-club-promo
+npm run video:render -- ARCKHÉ-club-promo
 ```
 
 El MP4 final queda en:
@@ -308,10 +308,10 @@ output/arckhe-content2video/<nome-do-projeto>/renders/<nome-do-projeto>.mp4
 TambiêÂ©n es posible ejecutar HyperFrames directamente dentro de cualquier video:
 
 ```bash
-cd output/arckhe-content2video/ARCKHê-club-promo
+cd output/arckhe-content2video/ARCKHÉ-club-promo
 npx --yes hyperframes@0.8.20 check
 npx --yes hyperframes@0.8.20 preview
-npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHê-club-promo.mp4
+npx --yes hyperframes@0.8.20 render --quality high --output renders/ARCKHÉ-club-promo.mp4
 ```
 
 ## OAuth de la suscripciêÂ³n o API
@@ -357,7 +357,7 @@ Estas dos opciones controlan el agente que construye el proyecto. Ninguna de ell
 
 ## Proyectos de ejemplo
 
-- `output/arckhe-content2video/ARCKHê-club-promo`: video de ARCKHê AI;
+- `output/arckhe-content2video/ARCKHÉ-club-promo`: video de ARCKHÉ AI;
 - `output/arckhe-content2video/zuckerberg-anti-dolly-parton`: artêÂ­culo en inglêÂ©s narrado con la misma voz brasileêÂ±a;
 - `output/arckhe-content2video/mudancas-compostas`: MVP original de aproximadamente 1 minuto.
 
@@ -401,4 +401,4 @@ Los campos RECURSO y CORRECCIêâN se muestran con dos dêÂ­gitos, per
 
 ## Licencia
 
-Uso interno y educativo de ARCKHê. Verifica los derechos del contenido de origen y de los medios antes de distribuir cada video.
+Uso interno y educativo de ARCKHÉ. Verifica los derechos del contenido de origen y de los medios antes de distribuir cada video.
