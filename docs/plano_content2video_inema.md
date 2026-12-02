@@ -43,7 +43,7 @@ O resultado ideal seria um vêÂ­deo com:
 - Trechos de vêÂ­deos existentes, quando autorizados.
 - Imagens geradas por IA quando faltarem recursos visuais.
 - MêÂºsica de fundo opcional.
-- Identidade visual do ARCKHê.
+- Identidade visual do ARCKHÉ.
 
 ---
 
@@ -219,7 +219,7 @@ Exemplo:
   "max_duration_ms": 78000,
   "tone": "direto, inteligente e acessêÂ­vel",
   "audience": "profissionais interessados em inteligêÂªncia artificial",
-  "brand_kit_id": "ARCKHê-default"
+  "brand_kit_id": "ARCKHÉ-default"
 }
 ```
 
@@ -434,7 +434,7 @@ Ele deve criar algo semelhante a:
         "start_ms": 18300,
         "end_ms": 22500,
         "fallback_strategy": "generated_image",
-        "fallback_prompt": "Visual cARCKHêtogrêÂ¡fico representando..."
+        "fallback_prompt": "Visual cARCKHÉtogrêÂ¡fico representando..."
       },
       "transition": "cut"
     }
@@ -937,7 +937,7 @@ O workflow deve possuir checkpoints e repetiêÂ§êÂ£o por etapa. Nunca r
 
 ---
 
-## 21. Como encaixar no ecossistema ARCKHê
+## 21. Como encaixar no ecossistema ARCKHÉ
 
 Criaria um serviêÂ§o independente chamado provisoriamente:
 
@@ -948,7 +948,7 @@ content2video-engine
 ou:
 
 ```text
-ARCKHê-content-video
+ARCKHÉ-content-video
 ```
 
 O bot nêÂ£o deveria conter toda a lêÂ³gica. Ele apenas faria:
@@ -968,9 +968,9 @@ Depois:
 
 O motor poderia ser utilizado por:
 
-- `musicavideo.ARCKHê AI`
-- `ARCKHêccvbot`
-- ARCKHê.PRO
+- `musicavideo.ARCKHÉ AI`
+- `ARCKHÉccvbot`
+- ARCKHÉ.PRO
 - AutomaêÂ§êÂ£o por Telegram
 - Painel web
 - API externa

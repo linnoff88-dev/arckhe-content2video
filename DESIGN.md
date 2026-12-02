@@ -1,5 +1,5 @@
 ---
-name: Content2Video ARCKHê
+name: Content2Video ARCKHÉ
 description: Bancada editorial responsiva para transformar links em vêÂ­deos e acompanhar a produêÂ§êÂ£o.
 colors:
   navy-ink: "#0b1021"
@@ -134,13 +134,13 @@ components:
     padding: "20px"
 ---
 
-# Design System: Content2Video ARCKHê
+# Design System: Content2Video ARCKHÉ
 
 ## Overview
 
 **Creative North Star: "A Bancada Editorial"**
 
-Content2Video ARCKHê êÂ© uma bancada de operaêÂ§êÂ£o editorial: escura, precisa e silenciosa, com a energia do ciano reservada para decisêÂµes, foco e progresso. A interface deve parecer uma ferramenta de produêÂ§êÂ£o madura ê¢â¬â superfêÂ­cies azul-marinho foscas, divisêÂ³rias finas, densidade controlada e hierarquia imediatamente legêÂ­vel ê¢â¬â sem ornamentaêÂ§êÂ£o que dispute atenêÂ§êÂ£o com a URL, o estado do trabalho ou o preview do vêÂ­deo.
+Content2Video ARCKHÉ êÂ© uma bancada de operaêÂ§êÂ£o editorial: escura, precisa e silenciosa, com a energia do ciano reservada para decisêÂµes, foco e progresso. A interface deve parecer uma ferramenta de produêÂ§êÂ£o madura ê¢â¬â superfêÂ­cies azul-marinho foscas, divisêÂ³rias finas, densidade controlada e hierarquia imediatamente legêÂ­vel ê¢â¬â sem ornamentaêÂ§êÂ£o que dispute atenêÂ§êÂ£o com a URL, o estado do trabalho ou o preview do vêÂ­deo.
 
 O fluxo visual êÂ© intake-first. A entrada ampla reêÂºne URL e formato; abaixo dela, o trilho de produêÂ§êÂ£o explica cada fase e a filmoteca oferece os artefatos acionêÂ¡veis no enquadramento real do projeto. Em telas estreitas, essa mesma ordem vira uma pilha contêÂ­nua, preservando prioridade, legibilidade e acesso êÂ s aêÂ§êÂµes.
 
@@ -271,7 +271,7 @@ O seletor 9:16 / 16:9 êÂ© um grupo de rêÂ¡dio, nunca um menu ou toggle
 
 ### Navigation
 
-A topbar de 66ê¢â¬â76px usa fundo Tinta Marinho translêÂºcido, divisor inferior e marca compacta êÂ  esquerda. A marca êÂ© acompanhada por um link textual Ciano de Leitura para o ARCKHê AI. O estado do sistema fica êÂ  direita com ponto semêÂ¢ntico e rêÂ³tulo explêÂ­cito; em mobile, a descriêÂ§êÂ£o longa vira um rêÂ³tulo curto como ê¢â¬ÅProntoê¢â¬Â ou ê¢â¬ÅAtenêÂ§êÂ£oê¢â¬Â, preservando significado sem estourar a linha.
+A topbar de 66ê¢â¬â76px usa fundo Tinta Marinho translêÂºcido, divisor inferior e marca compacta êÂ  esquerda. A marca êÂ© acompanhada por um link textual Ciano de Leitura para o ARCKHÉ AI. O estado do sistema fica êÂ  direita com ponto semêÂ¢ntico e rêÂ³tulo explêÂ­cito; em mobile, a descriêÂ§êÂ£o longa vira um rêÂ³tulo curto como ê¢â¬ÅProntoê¢â¬Â ou ê¢â¬ÅAtenêÂ§êÂ£oê¢â¬Â, preservando significado sem estourar a linha.
 
 ### Production Rail
 
