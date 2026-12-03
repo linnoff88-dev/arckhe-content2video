@@ -970,7 +970,7 @@ O motor poderia ser utilizado por:
 
 - `musicavideo.ARCKHÉ AI`
 - `ARCKHÉccvbot`
-- ARCKHÉ.PRO
+- ARCKHÉ AI
 - AutomaêÂ§êÂ£o por Telegram
 - Painel web
 - API externa
