@@ -8,7 +8,7 @@ Um link entra, um vídeo editável sai. O projeto lê uma página, cria roteiro,
 
 O padrão atual é vídeo vertical em português brasileiro, com cerca de 1 minuto e 30% de tolerância (42–78 s), voz fixa `pt-BR-FranciscaNeural` e nota mínima 8. A língua da página de origem não troca a voz: uma fonte em inglês continua recebendo narração pt-BR, salvo pedido explícito.
 
-[Abrir o guia visual](https://linnoff88-dev.github.io/arckhe-content2video/guia/) · [Plano do projeto](docs/plano_content2video_arckhe.md)
+[Abrir o guia visual](https://linnoff88-dev.github.io/arckhe-content2video/guia/) · [Plano do projeto](https://linnoff88-dev.github.io/arckhe-content2video/)
 
 Versão atual: `v1.06.00`. O histórico e as evoluções planejadas estão no [ROADMAP](ROADMAP.md).
 

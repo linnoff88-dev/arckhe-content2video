@@ -1,25 +1,24 @@
 <!DOCTYPE html>
 
-<!-- Landing e guia do projeto Content2Video ARCKHÉ. -->
+<!-- Landing e guia do projeto Content2Video ARCKHÉ AI. -->
 <html lang="es">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Content2Video ARCKHÉ: entra un enlace, sale un video</title>
-<meta content="Convierte pêÂ¡ginas y artêÂ­culos en videos verticales editables, con guion, voz pt-BR, subtêÂ­tulos y render MP4." name="description"/>
+<title>Content2Video ARCKHÉ AI: entra un enlace, sale un video</title>
+<meta content="Convierte páginas y artículos en videos verticales editables, con guion, voz pt-BR, subtítulos y render MP4." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -39,8 +38,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -48,7 +47,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -77,7 +76,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -93,72 +92,71 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-content2video/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-content2video/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-content2video/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<link href="https://inematds.github.io/content2video/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/content2video/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/content2video/guia/es/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">ê°Å¸Å½Â¬</span> Content2Video</a>
+<a class="brand" href="#top"><span class="emoji">🎬</span> Content2Video</a>
 <span class="sep">|</span>
-<span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a></span>
+<span class="clubpro"><a class="inema" href="https://linnoff88-dev.github.io/arckhe-content2video" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-content2video" rel="noopener" target="_blank">PRO</a></span>
 <div class="links">
-<a class="sec" href="#oque">QuêÂ© es</a><a class="sec" href="#fluxo">CêÂ³mo funciona</a><a class="sec" href="#guia">GuêÂ­a de uso</a><a class="sec" href="#exemplos">Ejemplos</a>
-<button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">ê°Å¸Åâ¢</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-content2video" rel="noopener" target="_blank">GitHub</a>
+<a class="sec" href="#oque">Qué es</a><a class="sec" href="#fluxo">Cómo funciona</a><a class="sec" href="#guia">Guía de uso</a><a class="sec" href="#exemplos">Ejemplos</a>
+<button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/content2video" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top"><div class="glow"></div><div class="wrap">
 <div><span class="chip">Del contenido al MP4</span><h1>Entra un enlace.<br/><span class="amb">Sale un video.</span></h1>
-<p class="lead">Convierte pêÂ¡ginas y artêÂ­culos en videos verticales editables, narrados en portuguêÂ©s y listos para revisiêÂ³n antes del render.</p>
-<div class="cta"><a class="btn" href="#guia">Comenzar la guêÂ­a</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-content2video" rel="noopener" target="_blank">Ver en GitHub</a></div>
+<p class="lead">Convierte páginas y artículos en videos verticales editables, narrados en portugués y listos para revisión antes del render.</p>
+<div class="cta"><a class="btn" href="#guia">Comenzar la guía</a><a class="btn ghost" href="https://github.com/inematds/content2video" rel="noopener" target="_blank">Ver en GitHub</a></div>
 </div>
 <figure><img alt="Content2Video: entra un enlace y sale un video, ilustrado con una URL que se transforma en un video MP4" fetchpriority="high" height="941" src="../assets/content2video-destaque.png" width="1672"/></figure>
 </div></header>
-<section id="oque"><div class="wrap"><span class="chip">QuêÂ© es</span><h2>Una pequeêÂ±a fêÂ¡brica de video, local y revisable</h2>
-<p class="sub">La IA investiga la fuente y prepara la producciêÂ³n. TêÂº mantienes el control editorial, abres cada composiciêÂ³n y decides cuêÂ¡ndo generar el archivo final.</p>
+<section id="oque"><div class="wrap"><span class="chip">Qué es</span><h2>Una pequeña fábrica de video, local y revisable</h2>
+<p class="sub">La IA investiga la fuente y prepara la producción. Tú mantienes el control editorial, abres cada composición y decides cuándo generar el archivo final.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸ââ Enlace como entrada</h3><p>Pega una URL en la interfaz o pêÂ¡sala por el terminal. El sistema crea un proyecto local en <code>output/arckhe-content2video/</code>.</p></div>
-<div class="card"><h3>ê¢ÅÂê¯Â¸Â Todo editable</h3><p>El guion, el storyboard, la voz, los subtêÂ­tulos, las escenas, los medios y los tiempos siguen accesibles en HyperFrames Studio.</p></div>
-<div class="card"><h3>ê°Å¸Å½Å¾ê¯Â¸Â Render con aprobaciêÂ³n</h3><p>El MP4 solo se genera despuêÂ©s de la validaciêÂ³n, con un botêÂ³n en la interfaz o un comando en el terminal.</p></div>
+<div class="card"><h3>🔗 Enlace como entrada</h3><p>Pega una URL en la interfaz o pásala por el terminal. El sistema crea un proyecto local en <code>output/content2video/</code>.</p></div>
+<div class="card"><h3>✏️ Todo editable</h3><p>El guion, el storyboard, la voz, los subtítulos, las escenas, los medios y los tiempos siguen accesibles en HyperFrames Studio.</p></div>
+<div class="card"><h3>🎞️ Render con aprobación</h3><p>El MP4 solo se genera después de la validación, con un botón en la interfaz o un comando en el terminal.</p></div>
 </div>
 </div></section>
-<section id="fluxo"><div class="wrap"><span class="chip">CêÂ³mo funciona</span><h2>De la pêÂ¡gina al video en seis pasos</h2>
-<p class="sub">La configuraciêÂ³n predeterminada conserva la misma voz pt-BR incluso cuando la fuente original estêÂ¡ en otro idioma.</p>
-<div class="flow"><span>URL</span><span class="arr">ê¢â â</span><span>InvestigaciêÂ³n</span><span class="arr">ê¢â â</span><span>Guion</span><span class="arr">ê¢â â</span><span>Escenas + voz</span><span class="arr">ê¢â â</span><span>RevisiêÂ³n</span><span class="arr">ê¢â â</span><span>MP4</span></div>
+<section id="fluxo"><div class="wrap"><span class="chip">Cómo funciona</span><h2>De la página al video en seis pasos</h2>
+<p class="sub">La configuración predeterminada conserva la misma voz pt-BR incluso cuando la fuente original está en otro idioma.</p>
+<div class="flow"><span>URL</span><span class="arr">→</span><span>Investigación</span><span class="arr">→</span><span>Guion</span><span class="arr">→</span><span>Escenas + voz</span><span class="arr">→</span><span>Revisión</span><span class="arr">→</span><span>MP4</span></div>
 </div></section>
 <section id="pre"><div class="wrap"><span class="chip">Requisitos previos</span><h2>Lo necesario para ejecutarlo</h2>
-<p class="sub">Usa el OAuth de la suscripciêÂ³n mediante Codex CLI, que es la opciêÂ³n predeterminada, o configura una clave de API solo en <code>.env</code>.</p>
+<p class="sub">Usa el OAuth de la suscripción mediante Codex CLI, que es la opción predeterminada, o configura una clave de API solo en <code>.env</code>.</p>
 <div class="grid g3">
 <div class="card"><h3>Node.js 22+</h3><p>Ejecuta la interfaz y el CLI.</p><pre>node --version</pre></div>
-<div class="card"><h3>Codex conectado</h3><p>Reutiliza el inicio de sesiêÂ³n OAuth local.</p><pre>codex login
+<div class="card"><h3>Codex conectado</h3><p>Reutiliza el inicio de sesión OAuth local.</p><pre>codex login
 codex login status</pre></div>
 <div class="card"><h3>FFmpeg</h3><p>Codifica e inspecciona el video final.</p><pre>ffmpeg -version</pre></div>
 </div>
 </div></section>
-<section id="guia"><div class="wrap"><span class="chip">GuêÂ­a de uso êÂ· paso a paso</span><h2>Elige la interfaz o la lêÂ­nea de comandos</h2>
+<section id="guia"><div class="wrap"><span class="chip">Guía de uso · paso a paso</span><h2>Elige la interfaz o la línea de comandos</h2>
 <p class="sub">En ambos modos, los valores predeterminados vienen de <code>.env</code>: 60 segundos, tolerancia del 30%, nota 8, voz Francisca y video 9:16.</p>
-<div class="step"><div class="b">1</div><div><h3>Instala</h3><p>Clona el proyecto y crea tu configuraciêÂ³n local.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-content2video.git
+<div class="step"><div class="b">1</div><div><h3>Instala</h3><p>Clona el proyecto y crea tu configuración local.</p><pre><span class="k">git clone https://github.com/inematds/content2video.git
 cd content2video
 cp .env.example .env
 npm install</span></pre></div></div>
-<div class="step"><div class="b">2</div><div><h3>Inicia la interfaz</h3><p>Ajusta las IP de <code>.env</code> si es necesario y abre la direcciêÂ³n que se muestra.</p><pre><span class="k">npm start</span>  <span class="c"># predeterminado: http://192.168.2.99:3080</span></pre></div></div>
-<div class="step"><div class="b">3</div><div><h3>O crêÂ©alo desde la terminal</h3><p>El slug opcional define el nombre de la carpeta del video.</p><pre><span class="k">npm run video:create -- https://www.ARCKHÉ AI/ ARCKHÉ AI-promo</span></pre></div></div>
-<div class="step"><div class="b">4</div><div><h3>Revisa y valida</h3><p>Abre el editor o ejecuta la verificaciêÂ³n automêÂ¡tica.</p><pre><span class="k">npm run video:preview -- ARCKHÉ AI-promo
-npm run video:check -- ARCKHÉ AI-promo</span></pre></div></div>
-<div class="step"><div class="b">5</div><div><h3>Renderiza</h3><p>El archivo final va a <code>output/arckhe-content2video/&lt;slug&gt;/renders/&lt;slug&gt;.mp4</code>.</p><pre><span class="k">npm run video:render -- ARCKHÉ AI-promo</span></pre></div></div>
+<div class="step"><div class="b">2</div><div><h3>Inicia la interfaz</h3><p>Ajusta las IP de <code>.env</code> si es necesario y abre la dirección que se muestra.</p><pre><span class="k">npm start</span>  <span class="c"># predeterminado: http://192.168.2.99:3080</span></pre></div></div>
+<div class="step"><div class="b">3</div><div><h3>O créalo desde la terminal</h3><p>El slug opcional define el nombre de la carpeta del video.</p><pre><span class="k">npm run video:create -- https://www.linnoff88-dev.github.io/arckhe-content2video/ inema-club-promo</span></pre></div></div>
+<div class="step"><div class="b">4</div><div><h3>Revisa y valida</h3><p>Abre el editor o ejecuta la verificación automática.</p><pre><span class="k">npm run video:preview -- inema-club-promo
+npm run video:check -- inema-club-promo</span></pre></div></div>
+<div class="step"><div class="b">5</div><div><h3>Renderiza</h3><p>El archivo final va a <code>output/content2video/&lt;slug&gt;/renders/&lt;slug&gt;.mp4</code>.</p><pre><span class="k">npm run video:render -- inema-club-promo</span></pre></div></div>
 </div></section>
 <section id="exemplos"><div class="wrap"><span class="chip">Ejemplos reales</span><h2>Tres videos ya producidos</h2>
-<p class="sub">La producciêÂ³n local reêÂºne un institucional de ARCKHÉ AI, un artêÂ­culo en inglêÂ©s narrado en pt-BR y el MVP original.</p>
+<p class="sub">La producción local reúne un institucional de ARCKHÉ AI.club, un artículo en inglés narrado en pt-BR y el MVP original.</p>
 <div class="ex">
-<figure><img alt="Fotogramas del video de ARCKHÉ AI" loading="lazy" src="../assets/exemplo-ARCKHÉ AI.jpg"/><figcaption>ARCKHÉ AI ê¢â¬â pêÂ¡gina de producto transformada en un video vertical.</figcaption></figure>
-<figure><img alt="Fotogramas del video sobre Zuckerberg y Dolly Parton" loading="lazy" src="../assets/exemplo-futurism.jpg"/><figcaption>Futurism ê¢â¬â fuente en inglêÂ©s con narraciêÂ³n brasileêÂ±a consistente.</figcaption></figure>
+<figure><img alt="Fotogramas del video de ARCKHÉ AI.club" loading="lazy" src="../assets/exemplo-inema-club.jpg"/><figcaption>ARCKHÉ AI.club — página de producto transformada en un video vertical.</figcaption></figure>
+<figure><img alt="Fotogramas del video sobre Zuckerberg y Dolly Parton" loading="lazy" src="../assets/exemplo-futurism.jpg"/><figcaption>Futurism — fuente en inglés con narración brasileña consistente.</figcaption></figure>
 </div>
 </div></section>
 <section id="roadmap"><div class="wrap"><span class="chip">Estado del proyecto</span><h2>Lo que ya funciona y el siguiente paso</h2>
-<p class="sub">La base operativa estêÂ¡ lista para probar en una red local.</p>
-<div class="phase"><div class="tag">Listo</div><div class="d"><strong>CreaciêÂ³n, ediciêÂ³n y renderizado</strong><span>Interfaz sin inicio de sesiêÂ³n, CLI, OAuth Codex, API opcional, voz configurable y descarga del MP4.</span></div></div>
-<div class="phase"><div class="tag">DespuêÂ©s</div><div class="d"><strong>OperaciêÂ³n pêÂºblica</strong><span>Agrega autenticaciêÂ³n, HTTPS, una cola persistente y lêÂ­mites antes de exponer la interfaz a internet.</span></div></div>
+<p class="sub">La base operativa está lista para probar en una red local.</p>
+<div class="phase"><div class="tag">Listo</div><div class="d"><strong>Creación, edición y renderizado</strong><span>Interfaz sin inicio de sesión, CLI, OAuth Codex, API opcional, voz configurable y descarga del MP4.</span></div></div>
+<div class="phase"><div class="tag">Después</div><div class="d"><strong>Operación pública</strong><span>Agrega autenticación, HTTPS, una cola persistente y límites antes de exponer la interfaz a internet.</span></div></div>
 </div></section>
-<footer><div class="wrap"><div class="pill">Node.js</div><div class="pill">Codex</div><div class="pill">HyperFrames</div><p style="margin-top:18px">Content2Video ARCKHÉ êÂ· Proyecto experimental êÂ· <a href="https://github.com/linnoff88-dev/arckhe-content2video">linnoff88-dev/content2video</a> êÂ· <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p></div></footer>
-<script>(function(){var KEY='content2video-theme',b=document.body,t=document.getElementById('themeToggle');if(localStorage.getItem(KEY)==='light'){b.classList.add('light');t.textContent='ê¢Ëâ¬ê¯Â¸Â';}t.addEventListener('click',function(){var light=b.classList.toggle('light');t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';localStorage.setItem(KEY,light?'light':'dark');});})();</script>
+<footer><div class="wrap"><div class="pill">Node.js</div><div class="pill">Codex</div><div class="pill">HyperFrames</div><p style="margin-top:18px">Content2Video ARCKHÉ AI · Proyecto experimental · <a href="https://github.com/inematds/content2video">linnoff88-dev/content2video</a> · <a href="https://linnoff88-dev.github.io/arckhe-content2video">ARCKHÉ AI.CLUB</a></p></div></footer>
+<script>(function(){var KEY='content2video-theme',b=document.body,t=document.getElementById('themeToggle');if(localStorage.getItem(KEY)==='light'){b.classList.add('light');t.textContent='☀️';}t.addEventListener('click',function(){var light=b.classList.toggle('light');t.textContent=light?'☀️':'🌙';localStorage.setItem(KEY,light?'light':'dark');});})();</script>
 </body>
 </html>
