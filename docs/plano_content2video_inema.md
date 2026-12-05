@@ -219,7 +219,7 @@ Exemplo:
   "max_duration_ms": 78000,
   "tone": "direto, inteligente e acessível",
   "audience": "profissionais interessados em inteligência artificial",
-  "brand_kit_id": "inema-default"
+  "brand_kit_id": "arckhe-default"
 }
 ```
 
@@ -948,7 +948,7 @@ content2video-engine
 ou:
 
 ```text
-inema-content-video
+arckhe-content-video
 ```
 
 O bot não deveria conter toda a lógica. Ele apenas faria:
@@ -969,7 +969,7 @@ Depois:
 O motor poderia ser utilizado por:
 
 - `musicavideo.linnoff88-dev.github.io/arckhe-content2video`
-- `inemaccvbot`
+- `arckheccvbot`
 - ARCKHÉ AI.PRO
 - Automação por Telegram
 - Painel web
