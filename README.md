@@ -1,4 +1,4 @@
-[![arckhe-content2video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-content2video/)
+[![arckhe-content2video — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-content2video/guia/)
 
 # Content2Video ARCKHÉ AI
 
@@ -8,7 +8,7 @@ Um link entra, um vídeo editável sai. O projeto lê uma página, cria roteiro,
 
 O padrão atual é vídeo vertical em português brasileiro, com cerca de 1 minuto e 30% de tolerância (42–78 s), voz fixa `pt-BR-FranciscaNeural` e nota mínima 8. A língua da página de origem não troca a voz: uma fonte em inglês continua recebendo narração pt-BR, salvo pedido explícito.
 
-[Abrir o guia visual](https://linnoff88-dev.github.io/arckhe-content2video/guia/) · [Plano do projeto](https://linnoff88-dev.github.io/arckhe-content2video/)
+[Abrir o guia visual](https://linnoff88-dev.github.io/arckhe-content2video/guia/) · [Plano do projeto](https://linnoff88-dev.github.io/arckhe-content2video/guia/)
 
 Versão atual: `v1.06.00`. O histórico e as evoluções planejadas estão no [ROADMAP](ROADMAP.md).
 
@@ -289,7 +289,7 @@ npm run video -- --help
 Crie um projeto a partir de uma URL. O último argumento, opcional, define o nome da pasta:
 
 ```bash
-npm run video:create -- https://linnoff88-dev.github.io/arckhe-content2video/ ARCKHÉ AI-promo
+npm run video:create -- https://linnoff88-dev.github.io/arckhe-content2video/guia/ ARCKHÉ AI-promo
 ```
 
 O comando cria `output/arckhe-content2video/ARCKHÉ AI-promo/`, gera o material editável e valida a composição, mas não renderiza automaticamente. Depois:

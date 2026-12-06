@@ -6,7 +6,7 @@ One link goes in; an editable video comes out. The project reads a page, creates
 
 The current default is a vertical video in Brazilian Portuguese, about 1 minute long with 30% tolerance (42â€“78 s), using the fixed voice `pt-BR-FranciscaNeural` and a minimum score of 8. The source pageâ€™s language does not change the voice: an English source still gets pt-BR narration unless explicitly requested otherwise.
 
-[Open the visual guide](https://linnoff88-dev.github.io/arckhe-content2video/ Â· [Project plan](docs/plano_content2video_ARCKHÉ.md)
+[Open the visual guide](https://linnoff88-dev.github.io/arckhe-content2video/guia/ Â· [Project plan](docs/plano_content2video_ARCKHÉ.md)
 
 Current version: `v1.06.00`. The history and planned updates are in the [ROADMAP](ROADMAP.md).
 

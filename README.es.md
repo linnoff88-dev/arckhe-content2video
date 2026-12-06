@@ -6,7 +6,7 @@ Entra un enlace, sale un video editable. El proyecto lee una página, crea el gu
 
 El estándar actual es un video vertical en portugués brasileño, de aproximadamente 1 minuto y con un 30% de tolerancia (42–78 s), voz fija `pt-BR-FranciscaNeural` y calificación mínima de 8. El idioma de la página de origen no cambia la voz: una fuente en inglés sigue recibiendo narración en pt-BR, salvo que se solicite explícitamente lo contrario.
 
-[Abrir la guía visual](https://linnoff88-dev.github.io/arckhe-content2video/ · [Plan del proyecto](docs/plano_content2video_ARCKHÉ.md)
+[Abrir la guía visual](https://linnoff88-dev.github.io/arckhe-content2video/guia/ · [Plan del proyecto](docs/plano_content2video_ARCKHÉ.md)
 
 Versión actual: `v1.06.00`. El historial y las evoluciones planificadas están en el [ROADMAP](ROADMAP.md).
 
