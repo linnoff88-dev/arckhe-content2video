@@ -295,7 +295,7 @@ function ctaPicker(checked) {
   return `<label class="cta-choice compact">
     <input type="checkbox" name="includeCta" ${checked ? "checked" : ""}>
     <span class="cta-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.8 2.8 6.2-6.2"/></svg></span>
-    <span><strong>Adicionar CTA ARCKHê AI ao final</strong><small>Ative para incluir o encerramento; desative para renderizar sem ele.</small></span>
+    <span><strong>Adicionar CTA ARCKHÉ AI ao final</strong><small>Ative para incluir o encerramento; desative para renderizar sem ele.</small></span>
   </label>`;
 }
 

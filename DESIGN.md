@@ -271,7 +271,7 @@ O seletor 9:16 / 16:9 é um grupo de rádio, nunca um menu ou toggle ambíguo. C
 
 ### Navigation
 
-A topbar de 66–76px usa fundo Tinta Marinho translúcido, divisor inferior e marca compacta à esquerda. A marca é acompanhada por um link textual Ciano de Leitura para o ARCKHÉ AI.CLUB. O estado do sistema fica à direita com ponto semântico e rótulo explícito; em mobile, a descrição longa vira um rótulo curto como “Pronto” ou “Atenção”, preservando significado sem estourar a linha.
+A topbar de 66–76px usa fundo Tinta Marinho translúcido, divisor inferior e marca compacta à esquerda. A marca é acompanhada por um link textual Ciano de Leitura para o ARCKHÉ AI. O estado do sistema fica à direita com ponto semântico e rótulo explícito; em mobile, a descrição longa vira um rótulo curto como “Pronto” ou “Atenção”, preservando significado sem estourar a linha.
 
 ### Production Rail
 
